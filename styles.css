@@ -69,6 +69,8 @@ img { display: block; max-width: 100%; height: auto; }
 .header { position: fixed; top: 0; width: 100%; height: var(--header-height); background-color: var(--container-color); z-index: var(--z-fixed); transition: background-color 0.3s ease, box-shadow 0.3s ease; }
 .header.scroll-header { background-color: rgba(13, 19, 38, 0.95); box-shadow: 0 6px 20px rgba(0,0,0,0.25); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; position: relative; }
+.nav__logo { color: var(--title-color); font-weight: var(--font-semi-bold); text-decoration: none; transition: color 0.3s ease; }
+.nav__logo:hover { color: var(--first-color); }
 .nav__menu { display: flex; gap: 2rem; }
 .nav__list { display: flex; gap: 2rem; list-style: none; }
 .nav__link { text-decoration: none; color: var(--text-color); font-weight: 500; transition: color 0.3s ease; position: relative; }
