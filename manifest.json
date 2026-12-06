@@ -1,7 +1,7 @@
 {
-  "name": "Veronika Ondrušová – QA Tester",
+  "name": "Veronika Ondrušová – QA Automation Engineer",
   "short_name": "Veronika",
-  "description": "Portfolio Veroniky Ondrušové – QA testerka se zaměřením na testování webu a automatizaci.",
+  "description": "Portfolio Veroniky Ondrušové – QA Automation Engineer (Selenium + Java, Playwright, API testování, CI/CD).",
   "lang": "cs",
   "start_url": ".",
   "scope": ".",
@@ -10,14 +10,15 @@
   "theme_color": "#0d1326",
   "icons": [
     {
-      "src": "images/portfolio.png",
+      "src": "images/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "images/portfolio.png",
+      "src": "images/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

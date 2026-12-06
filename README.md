@@ -1,5 +1,7 @@
 # Portfolio – Veronika Ondrušová, QA Automation Engineer
 
+[![E2E tests](https://github.com/Veronika181/Veronika_portfolio_website.github.io/actions/workflows/e2e.yml/badge.svg)](https://github.com/Veronika181/Veronika_portfolio_website.github.io/actions/workflows/e2e.yml)
+
 Personal portfolio website showcasing my QA work experience, skills and projects (Selenium + Java, Playwright, API testing, CI/CD).
 
 **Live:** https://veronika181.github.io/Veronika_portfolio_website.github.io/
@@ -21,5 +23,24 @@ Personal portfolio website showcasing my QA work experience, skills and projects
 ## Running locally
 
 Open `index.html` in any modern browser – no build step is needed.
+
+## Automated tests
+
+The site is covered by a [Playwright](https://playwright.dev) suite in [`tests/e2e`](tests/e2e), run by GitHub Actions on every push and pull request – on desktop Chrome and an emulated Pixel 7:
+
+- no console errors, valid canonical and social-preview metadata
+- every local link, image, the CV and the manifest return 200; every in-page anchor exists
+- desktop navigation, mobile menu (open, navigate, close, Escape) and the skip link
+- accessibility scan with axe-core (no serious or critical WCAG 2 A/AA violations), alt texts, reduced-motion support
+- no horizontal scrolling
+
+Run locally:
+
+```bash
+cd tests/e2e
+npm ci
+npx playwright install chromium
+npx playwright test
+```
 
 <img width="1750" height="1054" alt="Portfolio preview" src="https://github.com/user-attachments/assets/ec7a3f34-1674-4f91-8fc2-a90a581757bd" />
