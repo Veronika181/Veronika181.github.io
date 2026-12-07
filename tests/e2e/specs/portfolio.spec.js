@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-const SITE_URL = 'https://veronika181.github.io/Veronika_portfolio_website.github.io/';
+const SITE_URL = 'https://veronika181.github.io/';
 
 test.describe('Page basics', () => {
   test('loads without console errors', async ({ page }) => {
