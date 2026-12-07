@@ -1,10 +1,10 @@
 # Portfolio – Veronika Ondrušová, QA Automation Engineer
 
-[![E2E tests](https://github.com/Veronika181/Veronika_portfolio_website.github.io/actions/workflows/e2e.yml/badge.svg)](https://github.com/Veronika181/Veronika_portfolio_website.github.io/actions/workflows/e2e.yml)
+[![E2E tests](https://github.com/Veronika181/Veronika181.github.io/actions/workflows/e2e.yml/badge.svg)](https://github.com/Veronika181/Veronika181.github.io/actions/workflows/e2e.yml)
 
 Personal portfolio website showcasing my QA work experience, skills and projects (Selenium + Java, Playwright, API testing, CI/CD).
 
-**Live:** https://veronika181.github.io/Veronika_portfolio_website.github.io/
+**Live:** https://veronika181.github.io/
 
 ## Built with
 
