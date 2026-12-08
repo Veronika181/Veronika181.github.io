@@ -57,7 +57,9 @@ a:focus-visible, button:focus-visible, .nav__link:focus-visible, .btn-purple:foc
 img { display: block; max-width: 100%; height: auto; }
 
 /*=============== REUSABLE CLASSES ===============*/
-.container { max-width: 1120px; margin-inline: clamp(1rem, 2vw, 2rem); }
+:root { --container-max: 1120px; --container-gutter: clamp(1rem, 2vw, 2rem); }
+.container,
+.projects__category h3 { width: min(var(--container-max), 100% - 2 * var(--container-gutter)); margin-inline: auto; }
 .grid { display: grid; gap: 1.5rem; }
 .section { padding-block: 5rem 1rem; scroll-margin-top: calc(var(--header-height) + 1rem); }
 #approach { scroll-margin-top: calc(var(--header-height) + 1.5rem); }
@@ -447,7 +449,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 /*=============== BREAKPOINTS ===============*/
 @media screen and (max-width: 576px) {
-  .container { margin-inline: 1rem; }
+  :root { --container-gutter: 1rem; }
 }
 @media screen and (min-width: 577px) and (max-width: 1024px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
@@ -456,7 +458,7 @@ img { display: block; max-width: 100%; height: auto; }
   .grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media screen and (min-width: 2048px) {
-  .container { max-width: 1400px; }
+  :root { --container-max: 1400px; }
 }
 
 /* Specific responsive grid overrides for section components */
@@ -552,7 +554,7 @@ img { display: block; max-width: 100%; height: auto; }
   .home__image-wrapper { justify-content: center; margin-top: 1.5rem; }
   .home__image { width: 200px; height: 200px; }
   .nav { padding: 0.75rem 1rem; }
-  .container { margin-inline: 1rem; }
+  :root { --container-gutter: 1rem; }
   .section { padding-block: 3rem 1rem; }
   .projects__item { padding: 1rem; }
   .social-icons { justify-content: center; gap: 12px; }
