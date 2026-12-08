@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Veronika Ondrušová – životopis</title>
+<!--
+  Zdroj českého životopisu. PDF se vygeneruje příkazem:
+    node cv/build-cv.mjs
+  (výstup: CV-Veronika-Ondrusova-CZ.pdf v kořeni repozitáře)
+-->
+<style>
+  @page { size: A4; margin: 12mm 13mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", "Open Sans", Arial, sans-serif; font-size: 9.3pt; line-height: 1.38; color: #2b2b2b; }
+  a { color: #1f4e79; text-decoration: none; }
+  .accent { color: #1f4e79; }
+
+  header { display: grid; grid-template-columns: 27mm 1fr; gap: 6mm; align-items: center; margin-bottom: 4mm; }
+  header img { width: 27mm; height: 27mm; border-radius: 50%; object-fit: cover; border: 1.2mm solid #1f4e79; }
+  h1 { font-size: 20pt; line-height: 1.15; color: #1f2937; }
+  .role { font-size: 11pt; color: #1f4e79; font-weight: 600; margin: 1mm 0 2.5mm; }
+  .contacts { display: flex; flex-wrap: wrap; gap: 1mm 5mm; font-size: 9pt; }
+  .contacts b { font-weight: 600; }
+
+  section { margin-top: 3.5mm; }
+  section > h2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: 0.05em; color: #1f4e79; border-bottom: 0.4mm solid #1f4e79; padding-bottom: 0.6mm; margin-bottom: 2mm; break-after: avoid; }
+  section > .body > :not(.item) { margin-left: 31mm; }
+
+  .item { display: grid; grid-template-columns: 27mm 1fr; column-gap: 4mm; margin-bottom: 2.4mm; break-inside: avoid; }
+  .item .when { text-align: right; color: #555; font-size: 8.8pt; padding-top: 0.5mm; }
+  .item h3 { font-size: 10.2pt; color: #1f2937; }
+  .org { font-style: italic; font-weight: 600; color: #374151; }
+  .meta { color: #555; font-size: 8.8pt; margin-bottom: 1mm; }
+  ul { list-style: none; }
+  li { position: relative; padding-left: 3.2mm; margin-top: 0.7mm; }
+  li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.2mm; height: 1.2mm; border-radius: 50%; background: #1f4e79; }
+  li b { font-weight: 600; }
+  p + p { margin-top: 1mm; }
+
+  .project { margin-bottom: 1.8mm; break-inside: avoid; }
+  .project h3 { font-size: 10pt; color: #1f2937; }
+  .project .link { font-size: 8.8pt; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 1.2mm 1.5mm; }
+  .skills span { border: 0.25mm solid #c7d4e2; background: #f3f7fb; border-radius: 1mm; padding: 0.3mm 1.6mm; font-size: 8.8pt; }
+
+  table.lang { border-collapse: collapse; font-size: 8.8pt; }
+  table.lang th, table.lang td { padding: 0.5mm 2.4mm 0.5mm 0; text-align: left; }
+  table.lang th { font-weight: 600; color: #555; }
+  .note { font-size: 8pt; color: #666; font-style: italic; margin-top: 1mm; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="../images/profile.jpg" alt="">
+  <div>
+    <h1>Veronika Ondrušová, DiS.</h1>
+    <p class="role">QA Engineer · manuální a automatizované testování</p>
+    <div class="contacts">
+      <span><b>E-mail:</b> <a href="mailto:veronika.obrtelova@seznam.cz">veronika.obrtelova@seznam.cz</a></span>
+      <span><b>Telefon:</b> +420 604 163 329</span>
+      <span><b>Web:</b> <a href="https://veronika181.github.io/">veronika181.github.io</a></span>
+      <span><b>GitHub:</b> <a href="https://github.com/Veronika181">github.com/Veronika181</a></span>
+      <span><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/veronika-ondrusova/">linkedin.com/in/veronika-ondrusova</a></span>
+      <span><b>Bydliště:</b> Česko</span>
+      <span><b>Státní občanství:</b> české</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2>Pracovní zkušenosti</h2>
+  <div class="body">
+
+    <div class="item">
+      <div class="when">11/2024 – dosud</div>
+      <div>
+        <h3>QA Engineer | projekt pro Ministerstvo zemědělství ČR</h3>
+        <p class="org">O2 IT Services s.r.o. · <a href="https://www.o2its.cz/">o2its.cz</a></p>
+        <ul>
+          <li><b>Komplexní testování LPIS:</b> mapové vrstvy, geometrie parcel, BPEJ, eroze, logika GIS.</li>
+          <li><b>End-to-end validace UI/API/DB:</b> kontrola konzistence dat, analýza odpovědí API, prošetřování logů.</li>
+          <li><b>Ověřování dat v SQL:</b> SELECT, WHERE, JOIN, validace složitých datových struktur.</li>
+          <li><b>Automatizace v Playwrightu a Seleniu:</b> stabilní selektory, optimalizace testů, spouštění v CI/CD (Jenkins).</li>
+          <li><b>Kritické scénáře a hraniční případy:</b> ladění problémů v API a datech, podpora týmu při analýze a návrhu testů.</li>
+          <li><b>Automatizace testů s pomocí AI:</b> psaní nových automatizovaných testů s Claudem a jeho využití k analýze a opravě padajících testů; Copilot a Claude pro návrh testů, generování kroků a rychlou analýzu chyb.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">12/2023 – 03/2024</div>
+      <div>
+        <h3>QA Engineer | Creditas Bank</h3>
+        <p class="org">Creditas Digital Factory s.r.o. · <a href="https://www.creditas.cz/">creditas.cz</a></p>
+        <p class="meta">Olomouc</p>
+        <ul>
+          <li><b>Testování mobilního a webového bankovnictví:</b> zařízení iOS a Android, webová aplikace, platební toky, transakce, IBAN, QR platby, notifikace.</li>
+          <li><b>Onboarding klienta a přihlášení:</b> ověření identity, zadávání údajů, schvalovací kroky, bezpečnostní prvky, zpracování chyb.</li>
+          <li><b>Validace formulářů a platební logiky:</b> chybové hlášky, validace polí, obchodní pravidla, chování v hraničních případech.</li>
+          <li><b>Konzistence UI/API/DB:</b> ověřování dat napříč vrstvami a odhalování defektů.</li>
+          <li><b>Práce v Azure DevOps:</b> testovací případy, Boards, spolupráce v Kanbanu.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">08/2021 – dosud</div>
+      <div>
+        <h3>Specialistka GIS / pozemkových úprav</h3>
+        <p class="org">Státní pozemkový úřad · <a href="https://www.spucr.cz/">spucr.cz</a></p>
+        <p class="meta">Opava · zemědělství, lesnictví a rybářství</p>
+        <ul>
+          <li><b>Práce s daty GIS:</b> geometrie parcel, pozemkové úpravy, mapové vrstvy, přesnost prostorových dat.</li>
+          <li><b>Půdní a environmentální analýzy:</b> BPEJ, eroze, ukazatele sucha, klasifikace půd.</li>
+          <li><b>Kontrola a validace dat:</b> porovnávání mapových vrstev, geometrických dat a záznamů v registrech.</li>
+          <li><b>Komunikace s vlastníky pozemků:</b> administrativní podpora, dokumentace, koordinace pozemkových úprav.</li>
+          <li><b>Technická práce s geoprostorovými daty:</b> kontrola, interpretace a ověřování vstupů GIS pro úřední řízení.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Projekty</h2>
+  <div class="body">
+    <div class="project">
+      <h3>Testovací framework Selenium + Java</h3>
+      <p>Vlastní framework pro edalnice.gov.cz: Page Object Model, paralelní běh, data providery, Selenium Grid v Dockeru (Chrome, Edge), Allure reporty se screenshoty, CI v GitHub Actions.</p>
+      <p class="link"><a href="https://github.com/Veronika181/selenium-java-edalnice">github.com/Veronika181/selenium-java-edalnice</a></p>
+    </div>
+    <div class="project">
+      <h3>Automatizace testů API (REST Assured, Postman + Newman)</h3>
+      <p>Testy REST API v Javě s REST Assured a kolekce Postmanu spouštěné Newmanem, automaticky v CI s HTML reporty.</p>
+      <p class="link"><a href="https://github.com/Veronika181/rest-assured-api-tests">github.com/Veronika181/rest-assured-api-tests</a> · <a href="https://github.com/Veronika181/postman-api-tests">github.com/Veronika181/postman-api-tests</a></p>
+    </div>
+    <div class="project">
+      <h3>Výkonnostní testy v k6</h3>
+      <p>Smoke, zátěžové a spike testy s prahy SLO, které shodí běh při pomalých odpovědích, funkční kontroly pod zátěží a HTML reporty publikované z CI.</p>
+      <p class="link"><a href="https://github.com/Veronika181/k6-performance-tests">github.com/Veronika181/k6-performance-tests</a></p>
+    </div>
+    <div class="project">
+      <h3>AI Test Assistant (Claude API)</h3>
+      <p>Nástroj, který pomocí Claude API navrhuje testovací případy (pozitivní, negativní, hraniční) z uživatelských příběhů. Výstup AI automaticky kontrolují pravidla kvality a druhý model v roli hodnotitele (LLM-as-judge), evaly běží v CI.</p>
+      <p class="link"><a href="https://github.com/Veronika181/claude-test-assistant">github.com/Veronika181/claude-test-assistant</a></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Dovednosti</h2>
+  <div class="body">
+    <div class="skills">
+      <span>Automatizace testů (Playwright, Selenium)</span>
+      <span>Automatizace testů API (REST Assured, Postman + Newman)</span>
+      <span>Testování API v Postmanu</span>
+      <span>SoapUI</span>
+      <span>Výkonnostní testy (k6)</span>
+      <span>Selenium Grid v Dockeru</span>
+      <span>CI/CD (GitHub Actions, Jenkins)</span>
+      <span>Allure reporty</span>
+      <span>Automatizace testů s pomocí AI (Claude, Copilot)</span>
+      <span>Testování výstupů LLM</span>
+      <span>Oracle SQL Developer</span>
+      <span>Microsoft Access</span>
+      <span>Git, GitHub, GitLab</span>
+      <span>Docker</span>
+      <span>Atlassian (Jira, Confluence, Bitbucket)</span>
+      <span>Azure DevOps</span>
+      <span>Visual Studio, VS Code</span>
+      <span>IntelliJ IDEA</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Vzdělání a kurzy</h2>
+  <div class="body">
+    <div class="item">
+      <div class="when">03/2023 – 06/2023</div>
+      <div>
+        <h3>Czechitas | Digitální akademie: Testování softwaru</h3>
+        <p class="org"><a href="https://www.czechitas.cz/kurzy/digitalni-akademie-testovani">czechitas.cz</a></p>
+        <ul>
+          <li>Principy testování a agilní metodiky</li>
+          <li>Manuální i automatizované testování</li>
+          <li>Tvorba a dokumentace testovacích případů</li>
+          <li>Práce s JIRA a Zephyr</li>
+          <li>Základy SQL a HTML/CSS pro testování webu</li>
+          <li>Týmová komunikace a spolupráce, analytické myšlení, řešení problémů, organizace času</li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">10/2022 – 02/2023</div>
+      <div>
+        <h3>PyLadies | Začátečnický kurz programování v Pythonu</h3>
+        <p class="org"><a href="https://pyladies.cz/">pyladies.cz</a></p>
+        <p>Základy programování v Pythonu: proměnné, podmínky, cykly, funkce, práce se soubory, moduly a knihovny, základy testování a tvorba jednoduchých aplikací.</p>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">08/2018 – 05/2021</div>
+      <div>
+        <h3>Diplomovaná specialistka (DiS.) – Regionální politika v zemědělství</h3>
+        <p class="org">Masarykova střední škola zemědělská a Vyšší odborná škola, Opava · <a href="https://www.zemedelka-opava.cz/">zemedelka-opava.cz</a></p>
+        <p>Vyšší odborné studium zaměřené na ekonomiku, legislativu, dotační politiku, veřejnou správu a rozvoj venkova. Studium dalo pevný základ pro práci ve státní správě, samosprávě, zemědělských podnicích a neziskovém sektoru, například na Ministerstvu zemědělství, ve SZIF, na krajských a obecních úřadech, v regionálních rozvojových agenturách nebo v kontrolních a inspekčních orgánech.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Jazyky a řidičský průkaz</h2>
+  <div class="body">
+    <p><b>Mateřský jazyk:</b> čeština</p>
+    <table class="lang">
+      <tr><th></th><th>Poslech</th><th>Čtení</th><th>Psaní</th><th>Ústní projev</th><th>Ústní interakce</th></tr>
+      <tr><td><b>Angličtina</b></td><td>B1</td><td>B1</td><td>B1</td><td>B1</td><td>B1</td></tr>
+      <tr><td><b>Němčina</b></td><td>A2</td><td>A2</td><td>A1</td><td>A1</td><td>A1</td></tr>
+    </table>
+    <p class="note">Úrovně: A1 a A2 základní uživatel, B1 a B2 samostatný uživatel, C1 a C2 zkušený uživatel.</p>
+    <p style="margin-top:2mm"><b>Řidičský průkaz:</b> skupiny B, T</p>
+  </div>
+</section>
+
+
+
+</body>
+</html>
