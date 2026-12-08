@@ -1,4 +1,4 @@
-# Portfolio – Veronika Ondrušová, QA Automation Engineer
+# Portfolio – Veronika Ondrušová, QA Engineer
 
 [![E2E tests](https://github.com/Veronika181/Veronika181.github.io/actions/workflows/e2e.yml/badge.svg)](https://github.com/Veronika181/Veronika181.github.io/actions/workflows/e2e.yml)
 
