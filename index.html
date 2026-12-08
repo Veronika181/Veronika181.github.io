@@ -245,6 +245,65 @@
       </div>
     </section>
 
+    <!--==================== TESTING STORIES ====================-->
+    <section class="stories section" id="stories">
+      <h2 class="section__title"><span>Testing</span> Stories</h2>
+      <p class="stories__intro">Each project starts with a question. Here is what I tested, what I found and the test that proves it.</p>
+      <div class="container stories__grid">
+        <article class="story story--wide">
+          <p class="story__tag">Playwright · TypeScript · axe-core</p>
+          <h3 class="story__question">Does this website still work this morning?</h3>
+          <p>This portfolio is tested by its own Playwright suite: navigation, content, links, accessibility, SEO, responsive layout and a performance budget, in Chrome, Firefox, Safari, Android and iPhone. It runs on every change and every morning against the live site.</p>
+          <p class="story__found"><strong>Result:</strong> Found on this very site: a CV button whose screen-reader name differed from its visible label (WCAG 2.5.3), a jump to Contact that stopped short on iPhone because lazy images had no height, and a meta description too long for Google.</p>
+          <div class="story__links">
+            <a href="https://github.com/Veronika181/PortfolioTests/blob/main/tests/accessibility.spec.ts" target="_blank" rel="noopener noreferrer">Read the accessibility test</a>
+            <a href="https://github.com/Veronika181/PortfolioTests/actions/workflows/playwright.yml" target="_blank" rel="noopener noreferrer">See the daily runs</a>
+            <a href="https://github.com/Veronika181/PortfolioTests" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
+        <article class="story">
+          <p class="story__tag">Manual · exploratory · accessibility</p>
+          <h3 class="story__question">Do the English pages speak English to a screen reader?</h3>
+          <p>20 test cases on edalnice.gov.cz in production, designed with equivalence partitioning, boundary values and exploratory sessions, without ever completing a real purchase.</p>
+          <p class="story__found"><strong>Result:</strong> 2 defects reported: Czech <code>aria-label</code>s on the English and German pages, and a translation key used as an image alt text.</p>
+          <div class="story__links">
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/bug-reports/BUG-002-czech-aria-labels-in-other-languages.md" target="_blank" rel="noopener noreferrer">Read the bug report</a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/docs/test-summary-report.md" target="_blank" rel="noopener noreferrer">Test summary report</a>
+          </div>
+        </article>
+        <article class="story">
+          <p class="story__tag">SQL · pytest</p>
+          <h3 class="story__question">Can one car pay twice for the same days?</h3>
+          <p>11 SQL checks over a model vignette e-shop database, from licence plate format to payments without an order. The hardest one uses a self-join to find overlapping paid vignettes.</p>
+          <p class="story__found"><strong>Result:</strong> The checks are tested too: each must find exactly the planted defects and return nothing once the data is fixed, so there are no false alarms.</p>
+          <div class="story__links">
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/sql/checks.sql" target="_blank" rel="noopener noreferrer">Read the SQL checks</a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/tests/test_sql_checks.py" target="_blank" rel="noopener noreferrer">Read the pytest suite</a>
+          </div>
+        </article>
+        <article class="story">
+          <p class="story__tag">Python · Claude API · LLM evals</p>
+          <h3 class="story__question">How do you test an answer that is never the same twice?</h3>
+          <p>Claude designs test cases from a user story. Its output is checked by a strict schema, deterministic quality rules and an independent LLM judge that must score the suite at least 4 out of 5.</p>
+          <p class="story__found"><strong>Result:</strong> The judge is tested as well: a deliberately weak suite must score 2 or less, otherwise the judge would approve anything.</p>
+          <div class="story__links">
+            <a href="https://github.com/Veronika181/claude-test-assistant/blob/main/tests/evals/test_llm_evals.py#L51-L73" target="_blank" rel="noopener noreferrer">Read the judge meta-test</a>
+            <a href="https://github.com/Veronika181/claude-test-assistant" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
+        <article class="story">
+          <p class="story__tag">k6 · performance</p>
+          <h3 class="story__question">Is the pizza still right when the server is busy?</h3>
+          <p>Load and spike tests against a public demo shop, with SLO thresholds such as p95 under 500 ms for reads and under 1 s for orders. If any threshold breaks, CI fails.</p>
+          <p class="story__found"><strong>Result:</strong> Every response is checked, not only timed: under load, the recommended pizza must still respect the calorie limit and the vegetarian request.</p>
+          <div class="story__links">
+            <a href="https://github.com/Veronika181/k6-performance-tests/blob/main/lib/scenarios.js#L58-L66" target="_blank" rel="noopener noreferrer">Read the checks under load</a>
+            <a href="https://veronika181.github.io/k6-performance-tests/" target="_blank" rel="noopener noreferrer">Latest reports</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!--==================== PROJECTS ====================-->
     <section class="projects section" id="projects">
       <h2 class="section__title"><span>Selected</span> Projects</h2>
