@@ -11,8 +11,8 @@ test.describe('Page basics', () => {
 
     await page.goto('/');
 
-    await expect(page).toHaveTitle(/QA Automation Engineer/);
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('QA Automation Engineer');
+    await expect(page).toHaveTitle(/QA Engineer/);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('QA Engineer');
     // Google Fonts may be blocked offline – ignore network errors from third parties.
     expect(errors.filter((e) => !e.includes('fonts.g'))).toEqual([]);
   });
