@@ -495,6 +495,8 @@ img { display: block; max-width: 100%; height: auto; }
   transform: scale(1.1) rotate(2deg);
   box-shadow: 0 8px 16px rgba(128, 0, 128, 0.35);
 }
+.projects__item .project__preview { max-width: 200px; padding: 0; border: 1px solid rgba(168, 85, 247, 0.25); }
+.projects__item .project__preview:hover { transform: scale(1.04); }
 
 /*=============== BUTTON PURPLE (sjednocené) ===============*/
 .btn-purple {
