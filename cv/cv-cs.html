@@ -96,17 +96,17 @@
         <p class="org">Creditas Digital Factory s.r.o. · <a href="https://www.creditas.cz/">creditas.cz</a></p>
         <p class="meta">Olomouc</p>
         <ul>
-          <li><b>Testování mobilního a webového bankovnictví:</b> zařízení iOS a Android, webová aplikace, platební toky, transakce, IBAN, QR platby, notifikace.</li>
+          <li><b>Testování mobilního a webového bankovnictví:</b> iOS, Android a web; tuzemské, SEPA a SWIFT platby, validace IBAN a BIC, QR platby, notifikace.</li>
           <li><b>Onboarding klienta a přihlášení:</b> ověření identity, zadávání údajů, schvalovací kroky, bezpečnostní prvky, zpracování chyb.</li>
           <li><b>Validace formulářů a platební logiky:</b> chybové hlášky, validace polí, obchodní pravidla, chování v hraničních případech.</li>
-          <li><b>Konzistence UI/API/DB:</b> ověřování dat napříč vrstvami a odhalování defektů.</li>
+          <li><b>Konzistence UI/API/DB a logy v Kibaně:</b> ověřování dat napříč vrstvami, dohledávání neúspěšných plateb v logách.</li>
           <li><b>Práce v Azure DevOps:</b> testovací případy, Boards, spolupráce v Kanbanu.</li>
         </ul>
       </div>
     </div>
 
     <div class="item">
-      <div class="when">08/2021 – dosud</div>
+      <div class="when">2021 – 2022</div>
       <div>
         <h3>Specialistka GIS / pozemkových úprav</h3>
         <p class="org">Státní pozemkový úřad · <a href="https://www.spucr.cz/">spucr.cz</a></p>
@@ -127,6 +127,11 @@
 <section>
   <h2>Projekty</h2>
   <div class="body">
+    <div class="project">
+      <h3>Testy platebního API (SEPA, ISO 20022, SOAP, Kafka)</h3>
+      <p>Testy simulované platební služby v pytestu: SEPA a okamžité platby přes REST, zprávy ISO 20022 pain.001/pacs.002 s validací XSD a kontrolami XPath, SOAP služba podle WSDL, události v Kafce (skutečný broker v CI) a ověřování zůstatků v SQL. Test na XXE odhalil chybu (HTTP 500 místo odmítnutí FF01).</p>
+      <p class="link"><a href="https://github.com/Veronika181/payment-api-tests">github.com/Veronika181/payment-api-tests</a></p>
+    </div>
     <div class="project">
       <h3>Testovací framework Selenium + Java</h3>
       <p>Vlastní framework pro edalnice.gov.cz: Page Object Model, paralelní běh, data providery, Selenium Grid v Dockeru (Chrome, Edge), Allure reporty se screenshoty, CI v GitHub Actions.</p>
@@ -158,6 +163,11 @@
       <span>Automatizace testů API (REST Assured, Postman + Newman)</span>
       <span>Testování API v Postmanu</span>
       <span>SoapUI</span>
+      <span>Bankovnictví a platby: SEPA, SWIFT, ISO 20022 XML</span>
+      <span>SOAP/WSDL</span>
+      <span>Analýza logů (Kibana)</span>
+      <span>Kafka</span>
+      <span>Python (pytest)</span>
       <span>Výkonnostní testy (k6)</span>
       <span>Selenium Grid v Dockeru</span>
       <span>CI/CD (GitHub Actions, Jenkins)</span>
@@ -207,7 +217,7 @@
       <div>
         <h3>Diplomovaná specialistka (DiS.) – Regionální politika v zemědělství</h3>
         <p class="org">Masarykova střední škola zemědělská a Vyšší odborná škola, Opava · <a href="https://www.zemedelka-opava.cz/">zemedelka-opava.cz</a></p>
-        <p>Vyšší odborné studium zaměřené na ekonomiku, legislativu, dotační politiku, veřejnou správu a rozvoj venkova. Studium dalo pevný základ pro práci ve státní správě, samosprávě, zemědělských podnicích a neziskovém sektoru, například na Ministerstvu zemědělství, ve SZIF, na krajských a obecních úřadech, v regionálních rozvojových agenturách nebo v kontrolních a inspekčních orgánech.</p>
+        <p>Vyšší odborné studium zaměřené na ekonomiku, legislativu, dotační politiku, veřejnou správu a rozvoj venkova.</p>
       </div>
     </div>
   </div>

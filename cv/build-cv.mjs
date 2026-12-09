@@ -1,4 +1,6 @@
-// Builds the Czech CV PDF from cv/cv-cs.html.
+// Builds both CV PDFs from their HTML sources:
+//   cv/cv-en.html -> CV-Veronika-Ondrusova.pdf
+//   cv/cv-cs.html -> CV-Veronika-Ondrusova-CZ.pdf
 // Uses the Playwright that the e2e tests already install:
 //   cd tests/e2e && npm ci && cd ../..
 //   node cv/build-cv.mjs
@@ -10,12 +12,17 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(path.join(root, 'tests/e2e/package.json'));
 const { chromium } = require('@playwright/test');
 
-const source = pathToFileURL(path.join(root, 'cv/cv-cs.html')).href;
-const output = path.join(root, 'CV-Veronika-Ondrusova-CZ.pdf');
+const cvs = [
+  ['cv/cv-en.html', 'CV-Veronika-Ondrusova.pdf'],
+  ['cv/cv-cs.html', 'CV-Veronika-Ondrusova-CZ.pdf'],
+];
 
 const browser = await chromium.launch();
-const page = await browser.newPage();
-await page.goto(source, { waitUntil: 'load' });
-await page.pdf({ path: output, format: 'A4', printBackground: true, preferCSSPageSize: true });
+for (const [source, output] of cvs) {
+  const page = await browser.newPage();
+  await page.goto(pathToFileURL(path.join(root, source)).href, { waitUntil: 'load' });
+  await page.pdf({ path: path.join(root, output), format: 'A4', printBackground: true, preferCSSPageSize: true });
+  await page.close();
+  console.log(`Saved ${output}`);
+}
 await browser.close();
-console.log(`Saved ${path.relative(root, output)}`);
