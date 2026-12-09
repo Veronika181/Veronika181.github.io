@@ -129,7 +129,7 @@
   <div class="body">
     <div class="project">
       <h3>Payment API tests (SEPA, ISO 20022, SOAP, Kafka)</h3>
-      <p>pytest suite for a simulated payment service: SEPA and instant payments over REST, ISO 20022 pain.001/pacs.002 with XSD validation and XPath checks, a SOAP service from its WSDL, Kafka events (real broker in CI) and balances verified with SQL. An XXE test found a defect (HTTP 500 instead of an FF01 rejection).</p>
+      <p>pytest suite for a simulated payment service: SEPA and instant payments over REST, ISO 20022 pain.001/pacs.002 with XSD validation and XPath checks, a SOAP service from its WSDL, Kafka events (real broker in CI) and balances verified with SQL. Risk-based test strategy; runs in GitHub Actions and GitLab CI. An XXE test found a defect (HTTP 500 instead of an FF01 rejection).</p>
       <p class="link"><a href="https://github.com/Veronika181/payment-api-tests">github.com/Veronika181/payment-api-tests</a></p>
     </div>
     <div class="project">
@@ -170,7 +170,7 @@
       <span>Python (pytest)</span>
       <span>Performance testing (k6)</span>
       <span>Selenium Grid in Docker</span>
-      <span>CI/CD (GitHub Actions, Jenkins)</span>
+      <span>CI/CD (GitHub Actions, GitLab CI, Jenkins)</span>
       <span>Allure reports</span>
       <span>AI-assisted test automation (Claude, Copilot)</span>
       <span>Testing LLM output</span>

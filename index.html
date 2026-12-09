@@ -244,7 +244,7 @@
             <li>Test Design &amp; Exploratory Testing</li>
             <li>Manual Testing &amp; Bug Reporting (JIRA)</li>
             <li>Log Analysis (Kibana)</li>
-            <li>CI/CD (Jenkins, GitHub Actions, Docker)</li>
+            <li>CI/CD (Jenkins, GitHub Actions, GitLab CI, Docker)</li>
             <li>Git</li>
           </ul>
         </div>
@@ -270,11 +270,11 @@
         <article class="story story--wide">
           <p class="story__tag">SEPA · ISO 20022 · SOAP · Kafka · SQL</p>
           <h3 class="story__question">Does an instant payment of 100,000.01 EUR really get rejected?</h3>
-          <p>A simulated bank payment service, tested through every door: JSON, ISO 20022 <code>pain.001</code> XML checked against an XSD, a SOAP status service and events in Kafka. Boundary values, duplicates and blocked accounts, with balances checked by SQL. The real Kafka broker runs in CI.</p>
+          <p>A simulated bank payment service, tested through every door: JSON, ISO 20022 <code>pain.001</code> XML checked against an XSD, a SOAP status service and events in Kafka. Boundary values, duplicates and blocked accounts, with balances checked by SQL. A risk-based test strategy decides what is tested first, and the same pipeline runs in GitHub Actions and GitLab CI with a real Kafka broker.</p>
           <p class="story__found"><strong>Result:</strong> Found a defect in the service itself: an XML message with an undefined entity crashed validation with HTTP 500 instead of a proper FF01 rejection. To prove the 92 tests can catch bugs, four faults were planted by hand, and every one made a test fail.</p>
           <div class="story__links">
             <a href="https://github.com/Veronika181/payment-api-tests/blob/main/tests/test_payments_api.py" target="_blank" rel="noopener noreferrer">Read the payment tests</a>
-            <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-plan.md" target="_blank" rel="noopener noreferrer">Test plan</a>
+            <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-strategy.md" target="_blank" rel="noopener noreferrer">Test strategy</a>
             <a href="https://github.com/Veronika181/payment-api-tests" target="_blank" rel="noopener noreferrer">Repository</a>
           </div>
         </article>
@@ -416,7 +416,7 @@
         <div class="projects__container container grid">
           <div class="projects__item">
             <h4>Payment API Tests (SEPA)</h4>
-            <p>pytest suite for a simulated SEPA payment service: SCT and SCT Inst over REST, ISO 20022 pain.001/pacs.002 with XSD and XPath, SOAP via WSDL, Kafka events and SQL checks, in GitHub Actions.</p>
+            <p>pytest suite for a simulated SEPA payment service: SCT and SCT Inst over REST, ISO 20022 pain.001/pacs.002 with XSD and XPath, SOAP via WSDL, Kafka events and SQL checks, in GitHub Actions and GitLab CI.</p>
             <img src="images/github.png" alt="GitHub logo" class="project__logo" width="120" height="120" loading="lazy" decoding="async">
             <a href="https://github.com/Veronika181/payment-api-tests" target="_blank" rel="noopener noreferrer">View code</a>
             <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-cases.md" target="_blank" rel="noopener noreferrer">Test cases</a>

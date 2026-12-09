@@ -129,7 +129,7 @@
   <div class="body">
     <div class="project">
       <h3>Testy platebního API (SEPA, ISO 20022, SOAP, Kafka)</h3>
-      <p>Testy simulované platební služby v pytestu: SEPA a okamžité platby přes REST, zprávy ISO 20022 pain.001/pacs.002 s validací XSD a kontrolami XPath, SOAP služba podle WSDL, události v Kafce (skutečný broker v CI) a ověřování zůstatků v SQL. Test na XXE odhalil chybu (HTTP 500 místo odmítnutí FF01).</p>
+      <p>Testy simulované platební služby v pytestu: SEPA a okamžité platby přes REST, ISO 20022 pain.001/pacs.002 (XSD, XPath), SOAP podle WSDL, události v Kafce a zůstatky v SQL. Test strategie podle rizik; běží v GitHub Actions i GitLab CI. Test na XXE odhalil chybu (HTTP 500 místo odmítnutí FF01).</p>
       <p class="link"><a href="https://github.com/Veronika181/payment-api-tests">github.com/Veronika181/payment-api-tests</a></p>
     </div>
     <div class="project">
@@ -170,7 +170,7 @@
       <span>Python (pytest)</span>
       <span>Výkonnostní testy (k6)</span>
       <span>Selenium Grid v Dockeru</span>
-      <span>CI/CD (GitHub Actions, Jenkins)</span>
+      <span>CI/CD (GitHub Actions, GitLab CI, Jenkins)</span>
       <span>Allure reporty</span>
       <span>Automatizace testů s pomocí AI (Claude, Copilot)</span>
       <span>Testování výstupů LLM</span>
