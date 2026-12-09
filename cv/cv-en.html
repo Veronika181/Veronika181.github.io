@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Veronika Ondrušová – CV</title>
+<!--
+  Source of the English CV. Build the PDF with:
+    node cv/build-cv.mjs
+  (output: CV-Veronika-Ondrusova.pdf in the repository root)
+-->
+<style>
+  @page { size: A4; margin: 12mm 13mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", "Open Sans", Arial, sans-serif; font-size: 9.3pt; line-height: 1.38; color: #2b2b2b; }
+  a { color: #1f4e79; text-decoration: none; }
+  .accent { color: #1f4e79; }
+
+  header { display: grid; grid-template-columns: 27mm 1fr; gap: 6mm; align-items: center; margin-bottom: 4mm; }
+  header img { width: 27mm; height: 27mm; border-radius: 50%; object-fit: cover; border: 1.2mm solid #1f4e79; }
+  h1 { font-size: 20pt; line-height: 1.15; color: #1f2937; }
+  .role { font-size: 11pt; color: #1f4e79; font-weight: 600; margin: 1mm 0 2.5mm; }
+  .contacts { display: flex; flex-wrap: wrap; gap: 1mm 5mm; font-size: 9pt; }
+  .contacts b { font-weight: 600; }
+
+  section { margin-top: 3.5mm; }
+  section > h2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: 0.05em; color: #1f4e79; border-bottom: 0.4mm solid #1f4e79; padding-bottom: 0.6mm; margin-bottom: 2mm; break-after: avoid; }
+  section > .body > :not(.item) { margin-left: 31mm; }
+
+  .item { display: grid; grid-template-columns: 27mm 1fr; column-gap: 4mm; margin-bottom: 2.4mm; break-inside: avoid; }
+  .item .when { text-align: right; color: #555; font-size: 8.8pt; padding-top: 0.5mm; }
+  .item h3 { font-size: 10.2pt; color: #1f2937; }
+  .org { font-style: italic; font-weight: 600; color: #374151; }
+  .meta { color: #555; font-size: 8.8pt; margin-bottom: 1mm; }
+  ul { list-style: none; }
+  li { position: relative; padding-left: 3.2mm; margin-top: 0.7mm; }
+  li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.2mm; height: 1.2mm; border-radius: 50%; background: #1f4e79; }
+  li b { font-weight: 600; }
+  p + p { margin-top: 1mm; }
+
+  .project { margin-bottom: 1.8mm; break-inside: avoid; }
+  .project h3 { font-size: 10pt; color: #1f2937; }
+  .project .link { font-size: 8.8pt; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 1.2mm 1.5mm; }
+  .skills span { border: 0.25mm solid #c7d4e2; background: #f3f7fb; border-radius: 1mm; padding: 0.3mm 1.6mm; font-size: 8.8pt; }
+
+  table.lang { border-collapse: collapse; font-size: 8.8pt; }
+  table.lang th, table.lang td { padding: 0.5mm 2.4mm 0.5mm 0; text-align: left; }
+  table.lang th { font-weight: 600; color: #555; }
+  .note { font-size: 8pt; color: #666; font-style: italic; margin-top: 1mm; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="../images/profile.jpg" alt="">
+  <div>
+    <h1>Veronika Ondrušová, DiS.</h1>
+    <p class="role">QA Engineer · manual and automated testing</p>
+    <div class="contacts">
+      <span><b>E-mail:</b> <a href="mailto:veronika.obrtelova@seznam.cz">veronika.obrtelova@seznam.cz</a></span>
+      <span><b>Phone:</b> +420 604 163 329</span>
+      <span><b>Web:</b> <a href="https://veronika181.github.io/">veronika181.github.io</a></span>
+      <span><b>GitHub:</b> <a href="https://github.com/Veronika181">github.com/Veronika181</a></span>
+      <span><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/veronika-ondrusova/">linkedin.com/in/veronika-ondrusova</a></span>
+      <span><b>Home:</b> Czechia</span>
+      <span><b>Nationality:</b> Czech</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2>Work experience</h2>
+  <div class="body">
+
+    <div class="item">
+      <div class="when">11/2024 – present</div>
+      <div>
+        <h3>QA Engineer | project for the Ministry of Agriculture of the Czech Republic</h3>
+        <p class="org">O2 IT Services s.r.o. · <a href="https://www.o2its.cz/">o2its.cz</a></p>
+        <ul>
+          <li><b>Comprehensive LPIS testing:</b> map layers, parcel geometry, BPEJ, erosion, GIS logic.</li>
+          <li><b>End-to-end UI/API/DB validation:</b> data consistency checks, API response analysis, log investigation.</li>
+          <li><b>SQL data verification:</b> SELECT, WHERE, JOIN, validation of complex data structures.</li>
+          <li><b>Playwright/Selenium automation:</b> stable selectors, test optimization, CI/CD execution in Jenkins.</li>
+          <li><b>Critical scenario and edge-case coverage:</b> debugging API/data issues, supporting the team with analysis and test design.</li>
+          <li><b>AI-assisted test automation:</b> writing new automated tests with Claude and using it to analyse and fix failing tests; Copilot and Claude for test design, step generation and fast error analysis.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">12/2023 – 03/2024</div>
+      <div>
+        <h3>QA Engineer | Creditas Bank</h3>
+        <p class="org">Creditas Digital Factory s.r.o. · <a href="https://www.creditas.cz/">creditas.cz</a></p>
+        <p class="meta">Olomouc</p>
+        <ul>
+          <li><b>Mobile and web banking testing:</b> iOS/Android devices, desktop web app, payment flows, transactions, IBAN, QR payments, notifications.</li>
+          <li><b>Client onboarding and login flow:</b> identity verification, data entry, approval steps, security features, error handling.</li>
+          <li><b>Form and payment logic validation:</b> error messages, field validation, business rules, edge-case behaviour.</li>
+          <li><b>UI/API/DB consistency checks:</b> cross-layer data verification and defect identification.</li>
+          <li><b>Azure DevOps workflow:</b> test cases, Boards, Kanban collaboration.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">2021 – 2022</div>
+      <div>
+        <h3>GIS / Land Office Specialist</h3>
+        <p class="org">State Land Office (Státní pozemkový úřad) · <a href="https://www.spucr.cz/">spucr.cz</a></p>
+        <p class="meta">Opava · agriculture, forestry and fishing</p>
+        <ul>
+          <li><b>GIS data work:</b> parcel geometry, land consolidation, map layers, spatial data accuracy.</li>
+          <li><b>Soil and environmental analysis:</b> BPEJ, erosion, drought indicators, soil classification.</li>
+          <li><b>Data consistency and validation:</b> cross-checking map layers, geometric data and registry records.</li>
+          <li><b>Landowner communication:</b> administrative support, documentation, coordination of land adjustments.</li>
+          <li><b>Technical work with geospatial datasets:</b> reviewing, interpreting and verifying GIS inputs for official land processes.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="body">
+    <div class="project">
+      <h3>Payment API tests (SEPA, ISO 20022, SOAP, Kafka)</h3>
+      <p>pytest suite for a simulated payment service: SEPA and instant payments over REST, ISO 20022 pain.001/pacs.002 with XSD validation and XPath checks, a SOAP service from its WSDL, Kafka events (real broker in CI) and balances verified with SQL. An XXE test found a defect (HTTP 500 instead of an FF01 rejection).</p>
+      <p class="link"><a href="https://github.com/Veronika181/payment-api-tests">github.com/Veronika181/payment-api-tests</a></p>
+    </div>
+    <div class="project">
+      <h3>Selenium + Java test automation framework</h3>
+      <p>Own framework for edalnice.gov.cz: Page Object Model, parallel runs, data providers, Selenium Grid in Docker (Chrome, Edge), Allure reports with screenshots, CI in GitHub Actions.</p>
+      <p class="link"><a href="https://github.com/Veronika181/selenium-java-edalnice">github.com/Veronika181/selenium-java-edalnice</a></p>
+    </div>
+    <div class="project">
+      <h3>API test automation (REST Assured, Postman + Newman)</h3>
+      <p>REST API tests in Java with REST Assured and Postman collections run by Newman, executed automatically in CI with HTML reports.</p>
+      <p class="link"><a href="https://github.com/Veronika181/rest-assured-api-tests">github.com/Veronika181/rest-assured-api-tests</a> · <a href="https://github.com/Veronika181/postman-api-tests">github.com/Veronika181/postman-api-tests</a></p>
+    </div>
+    <div class="project">
+      <h3>Performance tests in k6</h3>
+      <p>Smoke, load and spike tests with SLO thresholds that fail the run when responses are too slow, functional checks under load and HTML reports published from CI.</p>
+      <p class="link"><a href="https://github.com/Veronika181/k6-performance-tests">github.com/Veronika181/k6-performance-tests</a></p>
+    </div>
+    <div class="project">
+      <h3>AI Test Assistant (Claude API)</h3>
+      <p>Tool that designs test cases (positive, negative, boundary) from user stories with the Claude API. The AI output is checked automatically by quality rules and by a second model as a judge (LLM-as-judge), with evals in CI.</p>
+      <p class="link"><a href="https://github.com/Veronika181/claude-test-assistant">github.com/Veronika181/claude-test-assistant</a></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="body">
+    <div class="skills">
+      <span>Test automation (Playwright, Selenium)</span>
+      <span>API test automation (REST Assured, Postman + Newman)</span>
+      <span>API testing in Postman</span>
+      <span>SoapUI</span>
+      <span>Payments: SEPA, ISO 20022 XML, SOAP/WSDL</span>
+      <span>Kafka</span>
+      <span>Python (pytest)</span>
+      <span>Performance testing (k6)</span>
+      <span>Selenium Grid in Docker</span>
+      <span>CI/CD (GitHub Actions, Jenkins)</span>
+      <span>Allure reports</span>
+      <span>AI-assisted test automation (Claude, Copilot)</span>
+      <span>Testing LLM output</span>
+      <span>Oracle SQL Developer</span>
+      <span>Microsoft Access</span>
+      <span>Git, GitHub, GitLab</span>
+      <span>Docker</span>
+      <span>Atlassian (Jira, Confluence, Bitbucket)</span>
+      <span>Azure DevOps</span>
+      <span>Visual Studio, VS Code</span>
+      <span>IntelliJ IDEA</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Education and training</h2>
+  <div class="body">
+    <div class="item">
+      <div class="when">03/2023 – 06/2023</div>
+      <div>
+        <h3>Czechitas | Digital Academy: Software Testing</h3>
+        <p class="org"><a href="https://www.czechitas.cz/kurzy/digitalni-akademie-testovani">czechitas.cz</a></p>
+        <ul>
+          <li>Testing principles and agile methodologies</li>
+          <li>Manual and automated testing</li>
+          <li>Test case creation and documentation</li>
+          <li>JIRA and Zephyr</li>
+          <li>Basic SQL and HTML/CSS for web testing</li>
+          <li>Team communication and collaboration, analytical thinking, problem-solving, time management</li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">10/2022 – 02/2023</div>
+      <div>
+        <h3>PyLadies | Beginner's Python Programming Course</h3>
+        <p class="org"><a href="https://pyladies.cz/">pyladies.cz</a></p>
+        <p>Basics of programming in Python: variables, conditions, loops, functions, working with files, modules and libraries, basics of testing and creating simple applications.</p>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">08/2018 – 05/2021</div>
+      <div>
+        <h3>Certified specialist (DiS.) – Regional policy in agriculture</h3>
+        <p class="org">Masarykova střední škola zemědělská a Vyšší odborná škola, Opava · <a href="https://www.zemedelka-opava.cz/">zemedelka-opava.cz</a></p>
+        <p>Higher professional studies focused on economics, legislation, subsidy policy, public administration and rural development.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Languages and driving licence</h2>
+  <div class="body">
+    <p><b>Mother tongue:</b> Czech</p>
+    <table class="lang">
+      <tr><th></th><th>Listening</th><th>Reading</th><th>Writing</th><th>Spoken production</th><th>Spoken interaction</th></tr>
+      <tr><td><b>English</b></td><td>B1</td><td>B1</td><td>B1</td><td>B1</td><td>B1</td></tr>
+      <tr><td><b>German</b></td><td>A2</td><td>A2</td><td>A1</td><td>A1</td><td>A1</td></tr>
+    </table>
+    <p class="note">Levels: A1 and A2 basic user; B1 and B2 independent user; C1 and C2 proficient user.</p>
+    <p style="margin-top:2mm"><b>Driving licence:</b> B, T</p>
+  </div>
+</section>
+
+
+
+</body>
+</html>
