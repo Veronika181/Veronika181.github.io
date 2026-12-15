@@ -234,7 +234,6 @@
             <li>Performance Testing (k6)</li>
             <li>Banking &amp; payments: SEPA, SWIFT, ISO 20022 XML</li>
             <li>SOAP/WSDL</li>
-            <li>Kafka (event checks)</li>
             <li>AI in Testing (Claude API, LLM evals)</li>
           </ul>
         </div>
@@ -268,7 +267,7 @@
           </div>
         </article>
         <article class="story story--wide">
-          <p class="story__tag">SEPA · ISO 20022 · SOAP · Kafka · SQL</p>
+          <p class="story__tag">SEPA · ISO 20022 · SOAP · SQL</p>
           <h3 class="story__question">Does an instant payment of 100,000.01 EUR really get rejected?</h3>
           <p>A simulated bank payment service, tested through every door: JSON, ISO 20022 <code>pain.001</code> XML checked against an XSD, a SOAP status service and events in Kafka. Boundary values, duplicates and blocked accounts, with balances checked by SQL. A risk-based test strategy decides what is tested first, and the same pipeline runs in GitHub Actions and GitLab CI with a real Kafka broker.</p>
           <p class="story__found"><strong>Result:</strong> Found a defect in the service itself: an XML message with an undefined entity crashed validation with HTTP 500 instead of a proper FF01 rejection. To prove the 92 tests can catch bugs, four faults were planted by hand, and every one made a test fail.</p>
