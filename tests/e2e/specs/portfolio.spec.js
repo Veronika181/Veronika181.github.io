@@ -73,7 +73,7 @@ test.describe('Links and assets', () => {
 
     const [download] = await Promise.all([
       page.waitForEvent('download'),
-      page.getByRole('link', { name: 'Download CV' }).first().click(),
+      page.getByRole('link', { name: 'Download My CV' }).first().click(),
     ]);
     expect(download.suggestedFilename()).toMatch(/\.pdf$/);
   });
