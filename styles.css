@@ -659,3 +659,8 @@ img { display: block; max-width: 100%; height: auto; }
 /* Work logos: same height, natural width */
 .jobs__item .job__logo { width: auto; height: 56px; max-width: 160px; object-fit: contain; padding: 0.5rem 0.75rem; margin-bottom: 1rem; }
 .jobs__item .job__logo:hover { transform: none; }
+
+/*=============== HERO FACTS ===============*/
+.home__facts { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.9rem 0 0.2rem; padding: 0; }
+.home__facts li { padding: 0.3rem 0.8rem; border-radius: 999px; border: 1px solid rgba(168, 85, 247, 0.35); background: rgba(168, 85, 247, 0.08); color: var(--title-color); font-size: var(--small-font-size); }
+@media screen and (max-width: 1024px) { .home__facts { justify-content: center; } }
