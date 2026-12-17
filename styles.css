@@ -631,3 +631,9 @@ img { display: block; max-width: 100%; height: auto; }
 .home__facts { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.9rem 0 0.2rem; padding: 0; }
 .home__facts li { padding: 0.3rem 0.8rem; border-radius: 999px; border: 1px solid rgba(168, 85, 247, 0.35); background: rgba(168, 85, 247, 0.08); color: var(--title-color); font-size: var(--small-font-size); }
 @media screen and (max-width: 1024px) { .home__facts { justify-content: center; } }
+
+/*=============== COPY EMAIL ===============*/
+.contact__copy-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.contact__copy { font: inherit; font-size: var(--small-font-size); font-weight: var(--font-medium); color: var(--title-color); background: rgba(168, 85, 247, .2); border: 1px solid var(--first-color); border-radius: .5rem; padding: .3rem .8rem; cursor: pointer; transition: background .3s ease; }
+.contact__copy:hover, .contact__copy:focus-visible { background: rgba(168, 85, 247, .35); }
+.contact__copy-status { display: block; min-height: 1.2em; margin-top: .35rem; font-size: var(--small-font-size); color: var(--first-color-light); }

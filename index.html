@@ -82,6 +82,11 @@
     <img src="images/github.png" alt="GitHub logo" class="icon" width="40" height="40" loading="lazy" decoding="async">
   </a>
 
+  <!-- E-mail -->
+  <a href="mailto:veronika.obrtelova@seznam.cz" class="email" aria-label="Email">
+    <img src="images/email.svg" alt="Email icon" class="icon" width="40" height="40" loading="lazy" decoding="async">
+  </a>
+
   <!-- Telefon -->
           <a href="tel:+420604163329" class="phone" aria-label="Phone number">
     <img src="images/phone.png" alt="Phone icon" class="icon" width="40" height="40" loading="lazy" decoding="async">
@@ -420,7 +425,11 @@
           <div class="contact__methods">
             <div class="contact__method">
               <strong>Email</strong>
-              <a href="mailto:veronika.obrtelova@seznam.cz" class="contact__link">veronika.obrtelova@seznam.cz</a>
+              <div class="contact__copy-row">
+                <a href="mailto:veronika.obrtelova@seznam.cz" class="contact__link" id="contact-email">veronika.obrtelova@seznam.cz</a>
+                <button type="button" class="contact__copy" id="copy-email" aria-label="Copy email address" aria-describedby="copy-email-status">Copy</button>
+              </div>
+              <span class="contact__copy-status" id="copy-email-status" role="status" aria-live="polite"></span>
             </div>
             <div class="contact__method">
               <strong>Phone</strong>

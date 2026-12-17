@@ -87,3 +87,26 @@ function toggleBackToTop() {
 }
 window.addEventListener('scroll', toggleBackToTop);
 toggleBackToTop();
+
+/*=============== COPY EMAIL ===============*/
+const copyEmailButton = document.getElementById('copy-email');
+const copyEmailStatus = document.getElementById('copy-email-status');
+const contactEmail = document.getElementById('contact-email');
+
+if (copyEmailButton && contactEmail) {
+  copyEmailButton.addEventListener('click', async () => {
+    const email = contactEmail.textContent.trim();
+    try {
+      await navigator.clipboard.writeText(email);
+      copyEmailButton.textContent = 'Copied';
+      if (copyEmailStatus) copyEmailStatus.textContent = 'Email address copied to clipboard.';
+    } catch {
+      window.getSelection().selectAllChildren(contactEmail);
+      if (copyEmailStatus) copyEmailStatus.textContent = 'Press Ctrl+C to copy the selected address.';
+    }
+    setTimeout(() => {
+      copyEmailButton.textContent = 'Copy';
+      if (copyEmailStatus) copyEmailStatus.textContent = '';
+    }, 3000);
+  });
+}
