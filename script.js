@@ -79,3 +79,11 @@ function scrollHeader() {
   }
 }
 window.addEventListener('scroll', scrollHeader);
+
+/*=============== BACK TO TOP ===============*/
+function toggleBackToTop() {
+  const button = document.getElementById('back-to-top');
+  if (button) button.classList.toggle('show', window.scrollY >= 600);
+}
+window.addEventListener('scroll', toggleBackToTop);
+toggleBackToTop();
