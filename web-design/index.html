@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Web design portfolio of Veronika Ondrušová: interfaces designed in Figma and built in HTML, CSS and JavaScript." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Veronika Ondrušová – Web Design" />
+  <meta property="og:description" content="Interfaces designed in Figma and built in HTML, CSS and JavaScript." />
+  <meta property="og:url" content="https://veronika181.github.io/web-design/" />
+  <meta property="og:image" content="https://veronika181.github.io/web-design/images/calorie-home.jpg" />
+  <link rel="canonical" href="https://veronika181.github.io/web-design/" />
+  <link rel="icon" type="image/png" href="https://veronika181.github.io/images/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Unbounded:wght@400;600&display=swap" rel="stylesheet" />
+  <title>Veronika Ondrušová – Web Design</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a href="#main" class="nav__logo">Veronika Ondrušová <span>/ Web Design</span></a>
+      <ul class="nav__list">
+        <li><a href="#calorietracker">Case study</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="https://veronika181.github.io/" class="nav__qa">QA portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <p class="eyebrow">Web design &amp; front-end</p>
+      <h1>I design interfaces in Figma and build them in&nbsp;HTML, CSS and JavaScript.</h1>
+      <p class="hero__text">Every project here goes from a sketch to a working website. As a QA engineer, I also check how it behaves: on a phone, with a keyboard, and with real data.</p>
+      <div class="hero__actions">
+        <a href="#calorietracker" class="btn">See the case study</a>
+        <a href="https://veronika181.github.io/" class="btn btn--ghost">QA portfolio</a>
+      </div>
+    </section>
+
+    <!-- Case study -->
+    <section class="case" id="calorietracker" aria-labelledby="case-title">
+      <div class="wrap">
+        <p class="eyebrow">Case study</p>
+        <h2 id="case-title">CalorieTracker</h2>
+        <p class="lead">A nutrient calculator: you enter your daily calories and a macro ratio, and it tells you how much protein, carbs and fat to eat at each meal. It went through three design versions in Figma before I built it.</p>
+        <ul class="tags" aria-label="Tools">
+          <li>Figma</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Playwright tests</li>
+        </ul>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step__text">
+              <span class="step__num">01</span>
+              <h3>First version: three screens</h3>
+              <p>A simple mobile flow: start, enter your body data, get the result. Large buttons and steppers so it works with one thumb.</p>
+            </div>
+            <figure class="shot">
+              <img src="images/figma-v1.jpg" alt="Figma design, version 1: start screen, a form with gender, height, age and weight, and a result screen with calories per day" width="1322" height="852" loading="lazy" />
+            </figure>
+          </li>
+          <li class="step">
+            <div class="step__text">
+              <span class="step__num">02</span>
+              <h3>Second version: more precise input</h3>
+              <p>I added body fat and activity level, so the estimate is closer to reality, and designed a desktop layout next to the mobile one.</p>
+            </div>
+            <figure class="shot">
+              <img src="images/figma-v2.jpg" alt="Figma design, version 2: four mobile screens with body fat and activity level" width="1200" height="582" loading="lazy" />
+            </figure>
+          </li>
+          <li class="step step--wide">
+            <div class="step__text">
+              <span class="step__num">03</span>
+              <h3>Third version: the whole journey</h3>
+              <p>From a single number to a plan: weight goal, macronutrient ratio, and portions split into breakfast, snacks, lunch and dinner.</p>
+            </div>
+            <figure class="shot shot--scroll" tabindex="0" aria-label="Figma design, version 3 (scrolls sideways)">
+              <img src="images/figma-v3.jpg" alt="Figma design, version 3: result, weight goals, macronutrient ratio, its result, portions per day and macronutrients per day" width="1600" height="202" loading="lazy" />
+            </figure>
+          </li>
+          <li class="step step--wide">
+            <div class="step__text">
+              <span class="step__num">04</span>
+              <h3>Built and tested</h3>
+              <p>The final website is simpler than the designs: a clear start, one calculator in two steps, and calm green colours with high contrast. It works in light and dark mode and is tested with Playwright on desktop and mobile.</p>
+              <p class="links">
+                <a href="https://veronika181.github.io/--Calorie-calculator-app--/">Live website</a>
+                <a href="https://github.com/Veronika181/--Calorie-calculator-app--">Code on GitHub</a>
+              </p>
+            </div>
+            <div class="devices">
+              <figure class="browser">
+                <span class="browser__bar" aria-hidden="true"><i></i><i></i><i></i></span>
+                <img src="images/calorie.jpg" alt="CalorieTracker website on desktop: nutrient calculator with daily energy and macro ratio" width="1280" height="800" loading="lazy" />
+              </figure>
+              <figure class="phone">
+                <img src="images/calorie-mobile.jpg" alt="CalorieTracker website on a phone" width="780" height="1688" loading="lazy" />
+              </figure>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Other projects -->
+    <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+      <p class="eyebrow">More projects</p>
+      <h2 id="projects-title">Websites I designed and built</h2>
+
+      <article class="project">
+        <div class="devices">
+          <figure class="browser">
+            <span class="browser__bar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <img src="images/recipes.jpg" alt="My Recipes website: dark interface with a form for a new recipe" width="1280" height="800" loading="lazy" />
+          </figure>
+          <figure class="phone">
+            <img src="images/recipes-mobile.jpg" alt="My Recipes website on a phone" width="780" height="1688" loading="lazy" />
+          </figure>
+        </div>
+        <div class="project__text">
+          <h3>My Recipes</h3>
+          <p>An app for my own recipes and meal planning. A dark interface with soft glass cards, so long lists of recipes are easy on the eyes in the evening.</p>
+          <ul class="tags" aria-label="Tools"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p class="links">
+            <a href="https://veronika181.github.io/My-recipes/">Live website</a>
+            <a href="https://github.com/Veronika181/My-recipes">Code on GitHub</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="project project--reverse">
+        <figure class="poster">
+          <img src="images/weather.jpg" alt="Weather App: weather in Olomouc with a 5-day forecast and a temperature chart" width="700" height="1103" loading="lazy" />
+        </figure>
+        <div class="project__text">
+          <h3>Weather App</h3>
+          <p>Current weather and a 5-day forecast from the OpenWeatherMap API. The background colour changes with the weather, and the temperature chart shows the week at a glance.</p>
+          <ul class="tags" aria-label="Tools"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Chart.js</li></ul>
+          <p class="links">
+            <a href="https://veronikaweatherapp.netlify.app/">Live website</a>
+            <a href="https://github.com/Veronika181/Weather-app">Code on GitHub</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section class="cta wrap">
+      <h2>Want to see how I test?</h2>
+      <p>My main portfolio is about quality assurance: test automation, API testing and the bugs I found.</p>
+      <a href="https://veronika181.github.io/" class="btn">Go to the QA portfolio</a>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>© 2026 Veronika Ondrušová</p>
+    <p><a href="https://www.linkedin.com/in/veronika-ondrusova/">LinkedIn</a> · <a href="https://github.com/Veronika181">GitHub</a></p>
+  </footer>
+</body>
+</html>
