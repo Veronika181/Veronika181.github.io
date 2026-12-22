@@ -177,6 +177,11 @@ ul, ol { list-style: none; }
 .compare--poster { margin-top: 0; }
 .compare--poster .compare__frame { max-width: 380px; margin-inline: auto; }
 
+/* Wide project: picture on top, text below */
+.project--wide { grid-template-columns: 1fr; gap: 2rem; }
+.project--wide .project__text { max-width: 760px; }
+.brand { border-radius: var(--radius); overflow: hidden; }
+
 @media (max-width: 800px) {
   .nav__logo span, .nav__list li:not(:last-child) { display: none; }
   .hero { padding-block: 4rem 3.5rem; }
