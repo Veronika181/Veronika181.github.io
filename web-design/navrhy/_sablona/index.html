@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Šablona: po zkopírování tento řádek s noindex smaž -->
+  <meta name="robots" content="noindex" />
+  <meta name="description" content="NÁZEV: krátký popis návrhu." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NÁZEV – co to je" />
+  <meta property="og:description" content="Krátký popis návrhu." />
+  <meta property="og:url" content="https://veronika181.github.io/web-design/navrhy/NAZEV-SLOZKY/" />
+  <meta property="og:image" content="https://veronika181.github.io/web-design/navrhy/NAZEV-SLOZKY/cover.jpg" />
+  <link rel="canonical" href="https://veronika181.github.io/web-design/navrhy/NAZEV-SLOZKY/" />
+  <link rel="icon" type="image/png" href="https://veronika181.github.io/images/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" rel="stylesheet" />
+  <title>NÁZEV – co to je | Veronika Ondrušová</title>
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a href="../../" class="nav__logo">Veronika Ondrušová <span>/ Web Design</span></a>
+      <ul class="nav__list">
+        <li><a href="../../#calorietracker">Case study</a></li>
+        <li><a href="../">Designs</a></li>
+        <li><a href="../../#projects">Projects</a></li>
+        <li><a href="https://veronika181.github.io/" class="nav__qa">QA portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 1) Úvod: název, rok, jedna nebo dvě věty a typ práce -->
+    <section class="wrap gallery-head">
+      <p class="eyebrow"><a href="../">Designs</a> · 2027</p>
+      <h1>NÁZEV</h1>
+      <p class="hero__text">Pro koho to je a co bylo cílem, jednou nebo dvěma větami.</p>
+      <ul class="tags" aria-label="Type of work"><li>Web design</li><li>Figma</li></ul>
+    </section>
+
+    <!-- 2) Barvy a písmo (smaž, pokud nejsou potřeba) -->
+    <section class="wrap detail-facts" aria-label="Brand basics">
+      <div class="ds__card">
+        <h2 class="ds__label">Colours</h2>
+        <ul class="swatches swatches--3">
+          <li><span class="sw" style="--c:#1f7d53"></span><b>Barva 1</b><code>#1f7d53</code></li>
+          <li><span class="sw" style="--c:#f4f7f3"></span><b>Barva 2</b><code>#f4f7f3</code></li>
+          <li><span class="sw" style="--c:#b45309"></span><b>Barva 3</b><code>#b45309</code></li>
+        </ul>
+      </div>
+      <div class="ds__card">
+        <h2 class="ds__label">Type</h2>
+        <p class="type-sample">Ukázkový nadpis</p>
+        <p class="type-meta">Název písma · k čemu se používá</p>
+      </div>
+    </section>
+
+    <!-- 3) Obrázky: každý obrázek jeden <figure>. Třídy: piece (1 sloupec),
+         piece--wide nebo piece--half (2 sloupce), piece--full (celá šířka) -->
+    <section class="wrap" aria-labelledby="pieces-title">
+      <h2 id="pieces-title" class="ds__label">The pieces</h2>
+      <div class="pieces">
+        <figure class="piece piece--wide">
+          <img src="obrazek-1.jpg" alt="Popis, co je na obrázku" width="1600" height="1000" loading="lazy" />
+          <figcaption><b>Název</b> krátká poznámka</figcaption>
+        </figure>
+        <figure class="piece">
+          <img src="obrazek-2.jpg" alt="Popis, co je na obrázku" width="800" height="1200" loading="lazy" />
+          <figcaption><b>Název</b> krátká poznámka</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4) Odkazy na živý web nebo kód (smaž, pokud nejsou) -->
+    <section class="wrap">
+      <p class="links">
+        <a href="https://example.com/">Live website</a>
+      </p>
+    </section>
+
+    <nav class="wrap back" aria-label="More designs">
+      <a href="../" class="btn btn--ghost">← All designs</a>
+    </nav>
+  </main>
+
+  <footer class="footer wrap">
+    <p>© 2026 Veronika Ondrušová</p>
+    <p><a href="../../">Web design portfolio</a> · <a href="https://veronika181.github.io/">QA portfolio</a></p>
+  </footer>
+</body>
+</html>

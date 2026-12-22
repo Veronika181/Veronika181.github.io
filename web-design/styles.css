@@ -182,6 +182,51 @@ ul, ol { list-style: none; }
 .project--wide .project__text { max-width: 760px; }
 .brand { border-radius: var(--radius); overflow: hidden; }
 
+/* Gallery of designs (navrhy/) */
+.gallery-head { padding-block: 4.5rem 2.5rem; }
+.gallery-head .hero__text { max-width: 680px; }
+.gallery-head h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); }
+.gallery-head .eyebrow a { color: inherit; }
+.design-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+.design-card { display: flex; flex-direction: column; background: var(--container-color); border: 1px solid #1E293B; border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--text-color); transition: border-color .2s, transform .2s; }
+.design-card:hover { border-color: var(--first-color); transform: translateY(-3px); }
+.design-card img { aspect-ratio: 16 / 10; object-fit: cover; width: 100%; background: #efe9df; }
+.design-card__body { display: grid; gap: .25rem; padding: 1.25rem 1.25rem 1.5rem; }
+.design-card__year { font-size: .8rem; color: var(--text-color-light); }
+.design-card__title { font-size: 1.3rem; font-weight: 700; color: var(--title-color); }
+.design-card .tags span { background: rgba(45, 212, 191, .12); color: var(--first-color); border: 1px solid var(--line); font-size: .75rem; font-weight: 600; padding: .15rem .65rem; border-radius: 999px; }
+
+/* Design detail page */
+.detail-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 1rem; }
+.swatches--3 { grid-template-columns: repeat(3, 1fr); }
+.swatches--3 li { background: var(--body-color); }
+.type-sample { color: var(--title-color); margin-top: .5rem; }
+.type-sample--serif { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 1.9rem; line-height: 1.2; }
+.type-sample--sans { font-family: "Montserrat", system-ui, sans-serif; font-weight: 500; letter-spacing: .3em; font-size: 1rem; margin-top: 1.25rem; }
+.type-meta { font-size: .8rem; color: var(--text-color-light); }
+.pieces { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; align-items: start; }
+.piece { background: #efe9df; border-radius: var(--radius); padding: 1.5rem 1.5rem 0; overflow: hidden; }
+.piece img { margin-inline: auto; max-height: 420px; width: auto; max-width: 100%; filter: drop-shadow(0 12px 18px rgba(0, 0, 0, .18)); }
+.piece figcaption { margin: 1rem -1.5rem 0; padding: .8rem 1.5rem; background: var(--container-color); font-size: .85rem; color: var(--text-color); }
+.piece figcaption b { display: block; color: var(--title-color); font-weight: 600; }
+.piece--wide { grid-column: span 2; }
+.piece--half { grid-column: span 2; }
+.piece--full { grid-column: 1 / -1; }
+.soon { margin-top: 3rem; background: var(--container-color); border-left: 4px solid var(--first-color); border-radius: var(--radius); padding: 2rem; }
+.soon h2 { font-size: 1.4rem; margin-bottom: .6rem; }
+.soon p { max-width: 720px; }
+.back { padding-block: 3rem 1rem; }
+
+@media (max-width: 900px) {
+  .pieces { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .pieces { grid-template-columns: 1fr; }
+  .piece--wide, .piece--half { grid-column: auto; }
+  .piece img { max-height: 300px; }
+  .design-grid { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 800px) {
   .nav__logo span, .nav__list li:not(:last-child) { display: none; }
   .hero { padding-block: 4rem 3.5rem; }
