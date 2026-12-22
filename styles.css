@@ -707,3 +707,27 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.02em; }
 .home__highlight span { color: var(--first-color); }
 .btn-purple, .btn-purple:hover { background: transparent; color: var(--first-color); border: 1px solid rgba(45, 212, 191, 0.5); box-shadow: none; }
 .btn-purple:hover { background: rgba(45, 212, 191, 0.1); }
+
+/*=============== LEPICÍ ÚVOD NA POČÍTAČI ===============*/
+.about__intro { max-width: 720px; margin: -1.5rem auto 2rem; padding-inline: 1rem; color: var(--text-color); }
+.home__actions { align-items: stretch; }
+.home__actions .button, .home__actions .btn-purple { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3.25rem; padding: 0 1.75rem; line-height: 1; }
+
+@media (min-width: 1200px) {
+  .main { display: grid; grid-template-columns: minmax(0, 42%) minmax(0, 58%); max-width: 1280px; margin-inline: auto; column-gap: 2rem; }
+  .main > .section:not(.home) { grid-column: 2; }
+  .main > .home {
+    grid-column: 1; grid-row: 1 / span 20; align-self: start;
+    position: sticky; top: var(--header-height); height: calc(100vh - var(--header-height));
+    min-height: 0; background: none; align-items: center; justify-content: flex-start;
+  }
+  .home .container { width: 100%; }
+  .home__grid { grid-template-columns: 1fr; padding-block: 2rem; gap: 1.5rem; }
+  .home__image-wrapper { order: -1; justify-content: flex-start; }
+  .home__image { width: 112px; height: 112px; padding: 3px; }
+  .home__content { gap: 1.1rem; }
+  .home__title { font-size: 3rem; line-height: 1.05; }
+  .main > .section:not(.home) .section__title { text-align: left; }
+  .about__intro { margin-inline: 0; }
+  .home__icons { justify-content: flex-start; }
+}
