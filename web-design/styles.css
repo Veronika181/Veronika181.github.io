@@ -187,7 +187,7 @@ ul, ol { list-style: none; }
 .gallery-head .hero__text { max-width: 680px; }
 .gallery-head h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); }
 .gallery-head .eyebrow a { color: inherit; }
-.design-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+.design-grid { margin-bottom: 4.5rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
 .design-card { display: flex; flex-direction: column; background: var(--container-color); border: 1px solid #1E293B; border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--text-color); transition: border-color .2s, transform .2s; }
 .design-card:hover { border-color: var(--first-color); transform: translateY(-3px); }
 .design-card img { aspect-ratio: 16 / 10; object-fit: cover; width: 100%; background: #efe9df; }
