@@ -47,7 +47,7 @@
     <section class="case" id="calorietracker" aria-labelledby="case-title">
       <div class="wrap">
         <h2 id="case-title">Calorie<span>Tracker</span></h2>
-        <p class="lead">A nutrient calculator: you enter your daily calories and a macro ratio, and it tells you how much protein, carbs and fat to eat at each meal. It went through three design versions in Figma before I built it.</p>
+        <p class="lead">A nutrient calculator: you enter your daily calories and a macro ratio, and it tells you how much protein, carbs and fat to eat at each meal. It went through three design versions in Figma before I built it, and one more redesign after.</p>
         <ul class="tags" aria-label="Tools">
           <li>Figma</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Playwright tests</li>
         </ul>
@@ -87,13 +87,9 @@
           <li class="step step--wide">
             <div class="step__text">
               <span class="step__num">04</span>
-              <h3>Built and tested</h3>
-              <p>The final website is simpler than the designs: a clear start, one calculator in two steps, and calm green colours with high contrast. It works in light and dark mode and is tested with Playwright on desktop and mobile.</p>
-              <p>Testing changed the design too. An automated accessibility check (axe-core, WCAG 2.1 A/AA) on six main pages showed that my original green, orange and blue were too light for text. I darkened them until every one reached a contrast of at least 4.5&nbsp;:&nbsp;1.</p>
-              <p class="links">
-                <a href="https://veronika181.github.io/--Calorie-calculator-app--/">Live website</a>
-                <a href="https://github.com/Veronika181/--Calorie-calculator-app--">Code on GitHub</a>
-              </p>
+              <h3>First build</h3>
+              <p>The first website was simpler than the designs: a clear start, one calculator in two steps, and calm green colours with high contrast. It was tested with Playwright on desktop and mobile.</p>
+              <p>Testing changed the design too. An automated accessibility check (axe-core, WCAG 2.1 A/AA) showed that my original green, orange and blue were too light for text. I darkened them until every one reached a contrast of at least 4.5&nbsp;:&nbsp;1.</p>
             </div>
             <div class="devices">
               <figure class="browser">
@@ -102,6 +98,27 @@
               </figure>
               <figure class="phone">
                 <img src="images/calorie-mobile.jpg" alt="CalorieTracker website on a phone" width="780" height="1688" loading="lazy" />
+              </figure>
+            </div>
+          </li>
+          <li class="step step--wide">
+            <div class="step__text">
+              <span class="step__num">05</span>
+              <h3>Redesign: from a number to a plan</h3>
+              <p>I sketched the next version on a design canvas first, then rebuilt the app. The result now sits in its own panel with a ring chart, so you see the grams while you change the ratio. A side menu on desktop and a bottom bar on mobile connect the calculator with a daily plan and a shopping list, and every page works in light and dark mode.</p>
+              <p>The test suite grew with it: 79 Playwright tests, and the accessibility check now runs on all 12 pages in both light and dark mode.</p>
+              <p class="links">
+                <a href="https://veronika181.github.io/--Calorie-calculator-app--/">Live website</a>
+                <a href="https://github.com/Veronika181/--Calorie-calculator-app--">Code on GitHub</a>
+              </p>
+            </div>
+            <div class="devices">
+              <figure class="browser">
+                <span class="browser__bar" aria-hidden="true"><i></i><i></i><i></i></span>
+                <img src="images/calorie-redesign.jpg" alt="Redesigned CalorieTracker on desktop: side menu, calculator cards and a dark result panel with a ring chart showing grams of protein, carbs and fat" width="1280" height="800" loading="lazy" />
+              </figure>
+              <figure class="phone">
+                <img src="images/calorie-redesign-mobile.jpg" alt="Redesigned CalorieTracker on a phone: result panel at the top and a bottom navigation bar" width="780" height="1688" loading="lazy" />
               </figure>
             </div>
           </li>
