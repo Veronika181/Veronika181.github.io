@@ -34,7 +34,6 @@
   <main id="main">
     <div class="hero-band">
     <section class="hero wrap">
-      <p class="eyebrow">Web design &amp; front-end</p>
       <h1>I design interfaces in Figma and build them in&nbsp;HTML, CSS and JavaScript.</h1>
       <p class="hero__text">Every project here goes from a sketch to a working website. As a QA engineer, I also check how it behaves: on a phone, with a keyboard, and with real data.</p>
       <div class="hero__actions">
@@ -47,7 +46,6 @@
     <!-- Case study -->
     <section class="case" id="calorietracker" aria-labelledby="case-title">
       <div class="wrap">
-        <p class="eyebrow">Case study</p>
         <h2 id="case-title">Calorie<span>Tracker</span></h2>
         <p class="lead">A nutrient calculator: you enter your daily calories and a macro ratio, and it tells you how much protein, carbs and fat to eat at each meal. It went through three design versions in Figma before I built it.</p>
         <ul class="tags" aria-label="Tools">
@@ -81,8 +79,9 @@
               <h3>Third version: the whole journey</h3>
               <p>From a single number to a plan: weight goal, macronutrient ratio, and portions split into breakfast, snacks, lunch and dinner.</p>
             </div>
-            <figure class="shot shot--scroll" tabindex="0" aria-label="Figma design, version 3 (scrolls sideways)">
-              <img src="images/figma-v3.jpg" alt="Figma design, version 3: result, weight goals, macronutrient ratio, its result, portions per day and macronutrients per day" width="1600" height="202" loading="lazy" />
+            <figure class="shot shot--split">
+              <img src="images/figma-v3a.jpg" alt="Figma design, version 3, first half: result, weight goals and macronutrient ratio" width="795" height="202" loading="lazy" />
+              <img src="images/figma-v3b.jpg" alt="Figma design, version 3, second half: ratio result, portions per day and macronutrients per day" width="805" height="202" loading="lazy" />
             </figure>
           </li>
           <li class="step step--wide">
@@ -90,6 +89,7 @@
               <span class="step__num">04</span>
               <h3>Built and tested</h3>
               <p>The final website is simpler than the designs: a clear start, one calculator in two steps, and calm green colours with high contrast. It works in light and dark mode and is tested with Playwright on desktop and mobile.</p>
+              <p>Testing changed the design too. An automated accessibility check (axe-core, WCAG 2.1 A/AA) on six main pages showed that my original green, orange and blue were too light for text. I darkened them until every one reached a contrast of at least 4.5&nbsp;:&nbsp;1.</p>
               <p class="links">
                 <a href="https://veronika181.github.io/--Calorie-calculator-app--/">Live website</a>
                 <a href="https://github.com/Veronika181/--Calorie-calculator-app--">Code on GitHub</a>
@@ -111,7 +111,6 @@
 
     <!-- Other projects -->
     <section class="projects wrap" id="projects" aria-labelledby="projects-title">
-      <p class="eyebrow">More projects</p>
       <h2 id="projects-title">Websites I <span>designed and built</span></h2>
 
       <article class="project">
