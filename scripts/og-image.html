@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>og-image</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 630px; background: #0F172A; font-family: "Inter", sans-serif; color: #94A3B8; overflow: hidden; position: relative; }
+  .glow { position: absolute; inset: 0; background: radial-gradient(600px at 82% 50%, rgba(29, 78, 216, 0.18), transparent 80%); }
+  .wrap { position: relative; display: grid; grid-template-columns: 1fr 340px; align-items: center; gap: 60px; height: 100%; padding: 0 80px; }
+  .status { display: inline-flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 500; color: #5EEAD4; background: rgba(45, 212, 191, 0.1); padding: 8px 18px; border-radius: 9999px; }
+  .status::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #22C55E; }
+  h1 { margin-top: 28px; font-size: 64px; line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; color: #E2E8F0; }
+  .role { margin-top: 14px; font-size: 34px; font-weight: 600; letter-spacing: -0.01em; color: #5EEAD4; }
+  .line { margin-top: 26px; font-size: 24px; line-height: 1.4; }
+  .tags { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .tags span { font-size: 18px; font-weight: 500; color: #5EEAD4; background: rgba(45, 212, 191, 0.1); padding: 7px 16px; border-radius: 9999px; }
+  img { width: 340px; height: 340px; border-radius: 50%; object-fit: cover; border: 6px solid #5EEAD4; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <span class="status">Open to new QA roles</span>
+      <h1>Veronika Ondrušová</h1>
+      <p class="role">QA Engineer</p>
+      <p class="line">Manual &amp; automated testing: UI, API, database</p>
+      <div class="tags"><span>Selenium + Java</span><span>Playwright</span><span>API</span><span>SQL</span></div>
+    </div>
+    <img src="../images/profile.jpg" alt="">
+  </div>
+</body>
+</html>
