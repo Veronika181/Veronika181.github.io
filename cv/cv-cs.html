@@ -8,46 +8,54 @@
     node cv/build-cv.mjs
   (výstup: CV-Veronika-Ondrusova-CZ.pdf v kořeni repozitáře)
 -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet" />
 <style>
   @page { size: A4; margin: 12mm 13mm; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: "Segoe UI", "Open Sans", Arial, sans-serif; font-size: 9.3pt; line-height: 1.38; color: #2b2b2b; }
-  a { color: #1f4e79; text-decoration: none; }
-  .accent { color: #1f4e79; }
+  body { font-family: "Inter", "Segoe UI", Arial, sans-serif; font-size: 8.9pt; line-height: 1.36; color: #334155; }
+  a { color: #0F766E; text-decoration: none; }
+  .accent { color: #0F766E; }
 
   header { display: grid; grid-template-columns: 27mm 1fr; gap: 6mm; align-items: center; margin-bottom: 4mm; }
-  header img { width: 27mm; height: 27mm; border-radius: 50%; object-fit: cover; border: 1.2mm solid #1f4e79; }
-  h1 { font-size: 20pt; line-height: 1.15; color: #1f2937; }
-  .role { font-size: 11pt; color: #1f4e79; font-weight: 600; margin: 1mm 0 2.5mm; }
+  header img { width: 27mm; height: 27mm; border-radius: 50%; object-fit: cover; border: 1.2mm solid #0F766E; }
+  h1 { font-size: 20pt; line-height: 1.15; color: #0F172A; }
+  .role { font-size: 11pt; color: #0F766E; font-weight: 600; margin: 1mm 0 2.5mm; }
   .contacts { display: flex; flex-wrap: wrap; gap: 1mm 5mm; font-size: 9pt; }
   .contacts b { font-weight: 600; }
 
   section { margin-top: 3.5mm; }
-  section > h2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: 0.05em; color: #1f4e79; border-bottom: 0.4mm solid #1f4e79; padding-bottom: 0.6mm; margin-bottom: 2mm; break-after: avoid; }
+  section > h2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: 0.05em; color: #0F766E; border-bottom: 0.4mm solid #0F766E; padding-bottom: 0.6mm; margin-bottom: 2mm; break-after: avoid; }
   section > .body > :not(.item) { margin-left: 31mm; }
 
   .item { display: grid; grid-template-columns: 27mm 1fr; column-gap: 4mm; margin-bottom: 2.4mm; break-inside: avoid; }
-  .item .when { text-align: right; color: #555; font-size: 8.8pt; padding-top: 0.5mm; }
-  .item h3 { font-size: 10.2pt; color: #1f2937; }
-  .org { font-style: italic; font-weight: 600; color: #374151; }
-  .meta { color: #555; font-size: 8.8pt; margin-bottom: 1mm; }
+  .item .when { text-align: right; color: #64748B; font-size: 8.8pt; padding-top: 0.5mm; }
+  .item h3 { font-size: 10.2pt; color: #0F172A; }
+  .org { font-style: italic; font-weight: 600; color: #1E293B; }
+  .meta { color: #64748B; font-size: 8.8pt; margin-bottom: 1mm; }
   ul { list-style: none; }
   li { position: relative; padding-left: 3.2mm; margin-top: 0.7mm; }
-  li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.2mm; height: 1.2mm; border-radius: 50%; background: #1f4e79; }
+  li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.2mm; height: 1.2mm; border-radius: 50%; background: #0F766E; }
   li b { font-weight: 600; }
   p + p { margin-top: 1mm; }
 
   .project { margin-bottom: 1.8mm; break-inside: avoid; }
-  .project h3 { font-size: 10pt; color: #1f2937; }
+  .project h3 { font-size: 10pt; color: #0F172A; }
   .project .link { font-size: 8.8pt; }
 
   .skills { display: flex; flex-wrap: wrap; gap: 1.2mm 1.5mm; }
-  .skills span { border: 0.25mm solid #c7d4e2; background: #f3f7fb; border-radius: 1mm; padding: 0.3mm 1.6mm; font-size: 8.8pt; }
+  .skills span { border: 0; background: #F0FDFA; color: #115E59; border-radius: 9999px; padding: 0.3mm 1.6mm; font-size: 8.8pt; }
 
   table.lang { border-collapse: collapse; font-size: 8.8pt; }
   table.lang th, table.lang td { padding: 0.5mm 2.4mm 0.5mm 0; text-align: left; }
-  table.lang th { font-weight: 600; color: #555; }
-  .note { font-size: 8pt; color: #666; font-style: italic; margin-top: 1mm; }
+  table.lang th { font-weight: 600; color: #64748B; }
+  .note { font-size: 8pt; color: #64748B; font-style: italic; margin-top: 1mm; }
+  /* Hlavička jako na webu: tmavý pruh, světlé jméno, tyrkysová role */
+  header { background: #0F172A; color: #CBD5E1; border-radius: 3mm; padding: 4mm 5mm; }
+  header h1 { color: #F1F5F9; letter-spacing: -0.02em; }
+  header .role { color: #5EEAD4; }
+  header a { color: #99F6E4; }
+  header img { border-color: #5EEAD4; }
+  h1, h2, h3 { letter-spacing: -0.01em; }
 </style>
 </head>
 <body>
