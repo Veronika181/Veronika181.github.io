@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Vymyšlený podnik: do vyhledávačů nepatří -->
+  <meta name="robots" content="noindex" />
+  <meta name="description" content="Cvičný návrh webu pro vymyšlenou kavárnu Plecháček." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500..800&family=Figtree:wght@400..700&display=swap" rel="stylesheet" />
+  <title>Kavárna Plecháček (cvičný návrh)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#obsah">Přejít na obsah</a>
+  <p class="concept">Cvičný návrh, kavárna neexistuje. <a href="../">O návrhu</a></p>
+
+  <header class="top">
+    <a class="logo" href="#obsah">Plecháček</a>
+    <nav aria-label="Hlavní">
+      <a href="#nabidka">Nabídka</a>
+      <a href="#oteviracka">Otevírací doba</a>
+    </nav>
+  </header>
+
+  <main id="obsah">
+    <section class="hero">
+      <div class="hero__text">
+        <p class="status" id="stav">Po–Pá 7.30–18.00, So–Ne 9.00–17.00</p>
+        <h1>Káva z&nbsp;plecháčku jako na chalupě</h1>
+        <p>Filtrovaná káva, chleba s máslem a buchty z jednoho plechu. Když dojdou, upečeme je zase ráno.</p>
+        <a class="btn" href="#nabidka">Co je dnes na pultu</a>
+      </div>
+      <svg class="mug" viewBox="0 0 420 400" role="img" aria-label="Bílý smaltovaný hrnek s modrým okrajem">
+        <path d="M302 132c74-14 104 26 96 78-8 54-56 84-112 82" fill="none" stroke="#1b3a9c" stroke-width="30" stroke-linecap="round"/>
+        <path d="M302 132c74-14 104 26 96 78-8 54-56 84-112 82" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+        <path d="M30 70h290l-14 262c-1 24-18 38-42 38H86c-24 0-41-14-42-38z" fill="#fff"/>
+        <path d="M262 70h58l-14 262c-1 24-18 38-42 38h-46c24 0 32-14 33-38z" fill="#dfe6ec"/>
+        <ellipse cx="175" cy="70" rx="145" ry="30" fill="#1b3a9c"/>
+        <ellipse cx="175" cy="70" rx="129" ry="21" fill="#fff"/>
+        <path d="M52 78c20-10 68-17 123-17s103 7 123 17c-20 8-68 13-123 13S72 86 52 78z" fill="#4a2a1c"/>
+        <path d="M45 340c2 19 18 30 41 30h178c23 0 39-11 41-30-60 14-200 14-260 0z" fill="#1b3a9c"/>
+        <path d="M66 288l13-5 8 9-6 11-13-2z" fill="#26303f"/>
+        <g fill="#1b3a9c"><circle cx="96" cy="160" r="3"/><circle cx="142" cy="236" r="2.5"/><circle cx="206" cy="176" r="3"/><circle cx="118" cy="204" r="2"/><circle cx="182" cy="296" r="3"/><circle cx="236" cy="254" r="2.5"/><circle cx="162" cy="134" r="2"/><circle cx="72" cy="224" r="2.5"/></g>
+      </svg>
+    </section>
+
+    <section class="menu" id="nabidka">
+      <h2>Na pultu</h2>
+      <div class="menu__cols">
+        <div>
+          <h3>Káva</h3>
+          <dl>
+            <div><dt>Filtr v plecháčku</dt><dd>65 Kč</dd></div>
+            <div><dt>Espresso</dt><dd>55 Kč</dd></div>
+            <div><dt>Flat white</dt><dd>79 Kč</dd></div>
+            <div><dt>Bílá káva s cikorkou</dt><dd>59 Kč</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>Z plechu</h3>
+          <dl>
+            <div><dt>Buchta s mákem</dt><dd>38 Kč</dd></div>
+            <div><dt>Buchta s povidly</dt><dd>38 Kč</dd></div>
+            <div><dt>Jablečný koláč</dt><dd>62 Kč</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>K tomu</h3>
+          <dl>
+            <div><dt>Chleba s máslem a pažitkou</dt><dd>49 Kč</dd></div>
+            <div><dt>Vajíčko naměkko</dt><dd>35 Kč</dd></div>
+            <div><dt>Domácí sirup</dt><dd>45 Kč</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="note">Rostlinné mléko je bez příplatku. Na alergeny se zeptejte u pultu.</p>
+    </section>
+
+    <section class="hours" id="oteviracka">
+      <div>
+        <h2>Kdy máme otevřeno</h2>
+        <table>
+          <tbody>
+            <tr><th scope="row">Pondělí až pátek</th><td>7.30–18.00</td></tr>
+            <tr><th scope="row">Sobota a neděle</th><td>9.00–17.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h2>Přijďte rovnou</h2>
+        <p>Rezervace nebereme. Máme dvacet míst uvnitř a lavičku před výlohou. Psi jsou vítaní.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Kavárna Plecháček je vymyšlená. Názvy, ceny i otevírací doba slouží jen jako ukázka návrhu.</footer>
+  <script src="stav.js"></script>
+</body>
+</html>

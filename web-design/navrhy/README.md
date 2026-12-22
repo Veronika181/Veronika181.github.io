@@ -24,7 +24,3 @@ Každý návrh má vlastní složku s obrázky a stránkou `index.html`. Seznam 
    ```
 
 5. Nahraj na GitHub. Galerie se aktualizuje sama.
-
-## STANSEIN
-
-Obrázky jsou převedené ze souborů v `Desktop\Stan se in\navrhy-tiskovin`. Vynechaná je zadní strana děkovné kartičky (zástupný Instagram a slevový kód), nálepka na balík s názvem obce a vizitky. Až bude e-shop spuštěný, doplň do `stansein/index.html` snímky webu a odkaz.

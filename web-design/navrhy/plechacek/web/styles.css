@@ -1,0 +1,68 @@
+/* Plecháček: bílý smalt, kobaltový okraj, jedna teplá barva kávy */
+:root {
+  --smalt: #f3f6f8;
+  --bila: #ffffff;
+  --kobalt: #1b3a9c;
+  --kobalt-tmavy: #12276b;
+  --inkoust: #1c2333;
+  --seda: #4b5568;
+  --kava: #4a2a1c;
+  --nadpis: "Bricolage Grotesque", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--smalt); color: var(--inkoust); font: 400 1.0625rem/1.6 "Figtree", system-ui, sans-serif; border-top: 14px solid var(--kobalt); }
+a { color: var(--kobalt); text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid var(--kobalt); outline-offset: 4px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--nadpis); line-height: 1.05; color: var(--kobalt); text-wrap: balance; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 750; letter-spacing: -.02em; }
+.skip { position: absolute; left: 1rem; top: -5rem; background: var(--bila); padding: .6rem 1rem; z-index: 2; }
+.skip:focus { top: 1rem; }
+.concept { text-align: center; font-size: .9rem; padding: .5rem 1rem; color: var(--seda); }
+.top, main > section, footer { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1rem; }
+.logo { font: 800 1.5rem var(--nadpis); letter-spacing: -.02em; text-decoration: none; }
+.top nav { display: flex; gap: 1.5rem; }
+.top nav a { color: var(--inkoust); font-weight: 600; text-decoration: none; padding-block: .6rem; }
+.top nav a:hover { color: var(--kobalt); text-decoration: underline; }
+
+.hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; padding-block: 3rem 5.5rem; }
+.hero h1 { font-size: clamp(2.7rem, 6.4vw, 5rem); font-weight: 800; letter-spacing: -.035em; margin-block: 1.1rem 1.4rem; }
+.hero__text > p:not(.status) { max-width: 30rem; font-size: 1.2rem; color: var(--seda); }
+.status { display: inline-flex; align-items: center; gap: .6rem; font-weight: 600; }
+.status::before { content: ""; width: .7rem; height: .7rem; border-radius: 50%; border: 2px solid var(--seda); }
+.status--open::before { background: #1f7a45; border-color: #1f7a45; }
+.btn { display: inline-block; margin-top: 2rem; background: var(--kobalt); color: var(--bila); font-weight: 650; text-decoration: none; padding: .95rem 1.6rem; border-radius: 10px; }
+.btn:hover { background: var(--kobalt-tmavy); }
+.mug { width: 100%; max-width: 460px; height: auto; justify-self: end; }
+
+/* Nabídka je tác: bílá plocha s modrým okrajem jako hrnek */
+.menu { background: var(--bila); border: 6px solid var(--kobalt); border-radius: 36px; padding: clamp(1.75rem, 5vw, 3.5rem); scroll-margin-top: 1.5rem; }
+.menu__cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem 3.5rem; margin-top: 2.25rem; }
+.menu h3 { font-size: 1.35rem; font-weight: 700; color: var(--kava); margin-bottom: .6rem; }
+.menu dl > div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .6rem; border-bottom: 1px solid #d5dce4; }
+.menu dd { margin: 0; font-weight: 650; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.note { margin-top: 2rem; color: var(--seda); }
+
+.hours { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 4rem; padding-block: 5.5rem; scroll-margin-top: 0; }
+.hours h2 { margin-bottom: 1.25rem; }
+.hours p { max-width: 28rem; }
+table { border-collapse: collapse; width: 100%; max-width: 26rem; }
+th { text-align: left; font-weight: 400; }
+td { text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; }
+th, td { padding-block: .6rem; border-bottom: 1px solid #c5ced8; }
+footer { padding-block: 1.5rem 2.5rem; color: var(--seda); font-size: .95rem; }
+
+@media (max-width: 820px) {
+  .hero, .hours { grid-template-columns: 1fr; }
+  .hero { padding-block: 1.5rem 3.5rem; gap: 2.5rem; }
+  .mug { max-width: 280px; justify-self: center; }
+  .menu__cols { grid-template-columns: 1fr; }
+  .hours { padding-block: 3.5rem; }
+}
+@media (max-width: 480px) {
+  .top nav { gap: 1rem; font-size: 1rem; }
+  .menu { border-radius: 24px; border-width: 5px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -3,6 +3,15 @@
 // a přidej sem jeden záznam. Nejnovější návrh dej nahoru.
 const NAVRHY = [
   {
+    slug: 'plechacek',
+    title: 'Plecháček',
+    subtitle: 'Practice concept: website for a made-up café',
+    cover: 'plechacek/cover.jpg',
+    coverAlt: 'Café website with a large blue headline and a white enamel mug with a blue rim',
+    tags: ['Web design', 'Practice concept'],
+    year: 2026,
+  },
+  {
     slug: 'stansein',                       // název složky návrhu
     title: 'STANSEIN',
     subtitle: 'Brand and packaging for a clothing e-shop',

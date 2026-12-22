@@ -203,6 +203,9 @@ ul, ol { list-style: none; }
 .type-sample { color: var(--title-color); margin-top: .5rem; }
 .type-sample--serif { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 1.9rem; line-height: 1.2; }
 .type-sample--sans { font-family: "Montserrat", system-ui, sans-serif; font-weight: 500; letter-spacing: .3em; font-size: 1rem; margin-top: 1.25rem; }
+.type-sample--cafe { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; font-size: 1.8rem; line-height: 1.2; }
+.type-sample--cafe-text { font-family: "Figtree", system-ui, sans-serif; font-weight: 500; margin-top: 1.25rem; }
+.soon p + p { margin-top: .75rem; }
 .type-meta { font-size: .8rem; color: var(--text-color-light); }
 .pieces { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; align-items: start; }
 .piece { background: #efe9df; border-radius: var(--radius); padding: 1.5rem 1.5rem 0; overflow: hidden; }
