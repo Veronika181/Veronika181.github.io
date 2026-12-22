@@ -8,12 +8,15 @@
   <meta property="og:title" content="Veronika Ondrušová – Web Design" />
   <meta property="og:description" content="Interfaces designed in Figma and built in HTML, CSS and JavaScript." />
   <meta property="og:url" content="https://veronika181.github.io/web-design/" />
-  <meta property="og:image" content="https://veronika181.github.io/web-design/images/calorie-home.jpg" />
+  <meta property="og:image" content="https://veronika181.github.io/web-design/images/og-web-design.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://veronika181.github.io/web-design/" />
   <link rel="icon" type="image/png" href="https://veronika181.github.io/images/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Unbounded:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@400;500;600&family=Unbounded:wght@400;600&display=swap" rel="stylesheet" />
   <title>Veronika Ondrušová – Web Design</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -25,6 +28,7 @@
       <a href="#main" class="nav__logo">Veronika Ondrušová <span>/ Web Design</span></a>
       <ul class="nav__list">
         <li><a href="#calorietracker">Case study</a></li>
+        <li><a href="#design-system">Design system</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="https://veronika181.github.io/" class="nav__qa">QA portfolio</a></li>
       </ul>
@@ -107,6 +111,11 @@
               <h3>Redesign: from a number to a plan</h3>
               <p>I sketched the next version on a design canvas first, then rebuilt the app. The result now sits in its own panel with a ring chart, so you see the grams while you change the ratio. A side menu on desktop and a bottom bar on mobile connect the calculator with a daily plan and a shopping list, and every page works in light and dark mode.</p>
               <p>The test suite grew with it: 79 Playwright tests, and the accessibility check now runs on all 12 pages in both light and dark mode.</p>
+              <ul class="proof" aria-label="Checks">
+                <li><b>79</b> Playwright tests</li>
+                <li><b>12</b> pages checked with axe in light and dark mode</li>
+                <li><b>0</b> WCAG A/AA issues</li>
+              </ul>
               <p class="links">
                 <a href="https://veronika181.github.io/--Calorie-calculator-app--/">Live website</a>
                 <a href="https://github.com/Veronika181/--Calorie-calculator-app--">Code on GitHub</a>
@@ -121,8 +130,98 @@
                 <img src="images/calorie-redesign-mobile.jpg" alt="Redesigned CalorieTracker on a phone: result panel at the top and a bottom navigation bar" width="780" height="1688" loading="lazy" />
               </figure>
             </div>
+            <figure class="compare" style="--pos:50%">
+              <figcaption class="compare__caption">Before and after: drag the slider to compare the first build with the redesign.</figcaption>
+              <div class="compare__frame">
+                <img src="images/calorie-redesign.jpg" alt="After: redesigned calculator with a side menu and a result panel" width="1280" height="800" loading="lazy" />
+                <img src="images/calorie.jpg" alt="Before: first build with a top menu and a single column" width="1280" height="800" loading="lazy" class="compare__before" />
+                <span class="compare__tag compare__tag--before" aria-hidden="true">Before</span>
+                <span class="compare__tag compare__tag--after" aria-hidden="true">After</span>
+                <span class="compare__handle" aria-hidden="true"></span>
+                <input type="range" min="0" max="100" value="50" class="compare__range" aria-label="Show more of the first build or the redesign" />
+              </div>
+            </figure>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- Design system -->
+    <section class="ds wrap" id="design-system" aria-labelledby="ds-title">
+      <p class="eyebrow">CalorieTracker</p>
+      <h2 id="ds-title">Design <span>system</span></h2>
+      <p class="lead">One set of colours, type and components behind all 12 pages. Every text colour is checked against its background: the number is the contrast ratio, and WCAG AA needs at least 4.5&nbsp;:&nbsp;1 for normal text.</p>
+
+      <h3 class="ds__label">Colours: light mode</h3>
+      <ul class="swatches">
+        <li><span class="sw" style="--c:#1f7d53"></span><b>Green</b><code>#1f7d53</code><span class="ratio">5.1 : 1 on white</span></li>
+        <li><span class="sw" style="--c:#1a5c3e"></span><b>Green dark</b><code>#1a5c3e</code><span class="ratio">7.9 : 1 on white</span></li>
+        <li><span class="sw" style="--c:#b45309"></span><b>Orange</b><code>#b45309</code><span class="ratio">5.0 : 1 on white</span></li>
+        <li><span class="sw" style="--c:#2a5a97"></span><b>Protein</b><code>#2a5a97</code><span class="ratio">7.0 : 1 on white</span></li>
+        <li><span class="sw" style="--c:#8a5a12"></span><b>Carbs</b><code>#8a5a12</code><span class="ratio">5.9 : 1 on white</span></li>
+        <li><span class="sw" style="--c:#96401f"></span><b>Fat</b><code>#96401f</code><span class="ratio">6.9 : 1 on white</span></li>
+        <li><span class="sw" style="--c:#1c1c1c"></span><b>Text</b><code>#1c1c1c</code><span class="ratio">17.0 : 1 on white</span></li>
+        <li><span class="sw sw--line" style="--c:#b7dbc2"></span><b>Background</b><code>#b7dbc2</code><span class="ratio">page colour</span></li>
+      </ul>
+
+      <h3 class="ds__label">Colours: dark mode</h3>
+      <ul class="swatches">
+        <li><span class="sw sw--line" style="--c:#111814"></span><b>Background</b><code>#111814</code><span class="ratio">page colour</span></li>
+        <li><span class="sw sw--line" style="--c:#1b2620"></span><b>Surface</b><code>#1b2620</code><span class="ratio">cards</span></li>
+        <li><span class="sw" style="--c:#e6ede8"></span><b>Text</b><code>#e6ede8</code><span class="ratio">15.1 : 1 on background</span></li>
+        <li><span class="sw" style="--c:#7bd3a2"></span><b>Green</b><code>#7bd3a2</code><span class="ratio">8.7 : 1 on surface</span></li>
+        <li><span class="sw" style="--c:#8fb8ee"></span><b>Protein</b><code>#8fb8ee</code><span class="ratio">7.6 : 1 on surface</span></li>
+        <li><span class="sw" style="--c:#eebd62"></span><b>Carbs</b><code>#eebd62</code><span class="ratio">9.0 : 1 on surface</span></li>
+        <li><span class="sw" style="--c:#ef9b7b"></span><b>Fat</b><code>#ef9b7b</code><span class="ratio">7.2 : 1 on surface</span></li>
+      </ul>
+      <p class="ds__note">In dark mode, the colours are not just inverted: each one is lighter, so it keeps its contrast on the dark green surface.</p>
+
+      <div class="ds__grid">
+        <div class="ds__card">
+          <h3 class="ds__label">Type: Inter</h3>
+          <div class="kt kt--type">
+            <p class="kt-h1">Kalkulačka živin</p>
+            <p class="kt-h2">Poměr živin</p>
+            <p class="kt-body">Zadejte, kolik energie chcete denně přijmout.</p>
+          </div>
+          <ul class="ds__specs">
+            <li><b>Heading 1</b> 32 px · 800</li>
+            <li><b>Heading 2</b> 19 px · 700</li>
+            <li><b>Body</b> 16 px · 400</li>
+          </ul>
+        </div>
+        <div class="ds__card">
+          <h3 class="ds__label">Shape</h3>
+          <div class="kt kt--shapes" aria-hidden="true">
+            <span style="--r:8px">8</span><span style="--r:12px">12</span><span style="--r:16px">16</span><span style="--r:22px">22</span>
+          </div>
+          <ul class="ds__specs">
+            <li><b>8 px</b> inputs</li>
+            <li><b>12 px</b> buttons and chips</li>
+            <li><b>16 px</b> cards</li>
+            <li><b>22 px</b> result panel</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="ds__label">Components</h3>
+      <div class="kt kt--components">
+        <div class="kt-row">
+          <span class="kt-btn">Spočítat</span>
+          <span class="kt-chip kt-chip--on">Vyvážený</span>
+          <span class="kt-chip">Více bílkovin</span>
+          <span class="kt-input">2000<small>kcal</small></span>
+        </div>
+        <div class="kt-row kt-row--cards">
+          <div class="kt-macro" style="--m:#2f64a8;--t:#2a5a97"><span>Bílkoviny</span><b>150 g</b><small>600 kcal</small></div>
+          <div class="kt-macro" style="--m:#d6952b;--t:#8a5a12"><span>Sacharidy</span><b>200 g</b><small>800 kcal</small></div>
+          <div class="kt-macro" style="--m:#a6482a;--t:#96401f"><span>Tuky</span><b>67 g</b><small>600 kcal</small></div>
+          <div class="kt-result">
+            <span class="kt-ring" aria-hidden="true"></span>
+            <div><small>Denně</small><b>2000 kcal</b><small>30 / 40 / 30 %</small></div>
+          </div>
+        </div>
+        <p class="ds__note">Rebuilt here in HTML and CSS from the app's own tokens, not screenshots. Each macro keeps its colour everywhere: in the cards, the ring chart and the daily plan.</p>
       </div>
     </section>
 
@@ -143,6 +242,10 @@
         <div class="project__text">
           <h3>My Recipes</h3>
           <p>An app for my own recipes and meal planning. A dark interface with soft glass cards, so long lists of recipes are easy on the eyes in the evening.</p>
+          <ul class="proof" aria-label="Checks">
+            <li><b>0</b> axe WCAG A/AA issues on the recipe page</li>
+            <li><b>1</b> missing label found and fixed</li>
+          </ul>
           <ul class="tags" aria-label="Tools"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
           <p class="links">
             <a href="https://veronika181.github.io/My-recipes/">Live website</a>
@@ -152,12 +255,24 @@
       </article>
 
       <article class="project project--reverse">
-        <figure class="poster">
-          <img src="images/weather.jpg" alt="Weather App: weather in Olomouc with a 5-day forecast and a temperature chart" width="700" height="1103" loading="lazy" />
+        <figure class="compare compare--poster" style="--pos:50%">
+          <div class="compare__frame">
+            <img src="images/weather-redesign.jpg" alt="After: the sky colour fills the page and the weather sits on a frosted glass card" width="700" height="1103" loading="lazy" />
+            <img src="images/weather.jpg" alt="Before: a blue gradient card on a flat grey page" width="700" height="1103" loading="lazy" class="compare__before" />
+            <span class="compare__tag compare__tag--before" aria-hidden="true">Before</span>
+            <span class="compare__tag compare__tag--after" aria-hidden="true">After</span>
+            <span class="compare__handle" aria-hidden="true"></span>
+            <input type="range" min="0" max="100" value="50" class="compare__range" aria-label="Show more of the old or the new Weather App design" />
+          </div>
         </figure>
         <div class="project__text">
-          <h3>Weather App</h3>
-          <p>Current weather and a 5-day forecast from the OpenWeatherMap API. The background colour changes with the weather, and the temperature chart shows the week at a glance.</p>
+          <h3>Weather App: redesign</h3>
+          <p>Current weather and a 5-day forecast from the OpenWeatherMap API. The first version was a bright blue card on a grey page, with text that was hard to read at the bottom.</p>
+          <p>In the redesign, the sky colour fills the whole page and changes with the weather. The data sits on a frosted glass card, and humidity, wind and the forecast are tiles with the same shape. Every sky colour keeps white text at a contrast of at least 4.5&nbsp;:&nbsp;1.</p>
+          <ul class="proof" aria-label="Checks">
+            <li><b>0</b> axe WCAG A/AA issues</li>
+            <li><b>4.5 : 1</b> minimum contrast in every weather</li>
+          </ul>
           <ul class="tags" aria-label="Tools"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Chart.js</li></ul>
           <p class="links">
             <a href="https://veronikaweatherapp.netlify.app/">Live website</a>
@@ -178,5 +293,6 @@
     <p>© 2026 Veronika Ondrušová</p>
     <p><a href="https://www.linkedin.com/in/veronika-ondrusova/">LinkedIn</a> · <a href="https://github.com/Veronika181">GitHub</a></p>
   </footer>
+  <script src="compare.js"></script>
 </body>
 </html>
