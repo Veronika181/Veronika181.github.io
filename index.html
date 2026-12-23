@@ -32,11 +32,12 @@
   <!--==================== HEADER ====================-->
   <header class="header" id="header">
     <nav class="nav container">
-      <a href="#" class="nav__logo">Veronika Ondrušová</a>
+      <a href="#main" class="nav__logo">Veronika Ondrušová</a>
       <button class="nav__toggle" id="nav-toggle" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">☰</button>
       <div class="nav__menu" id="nav-menu" aria-label="Main navigation">
         <ul class="nav__list">
           <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#stories" class="nav__link">Testing Stories</a></li>
           <li><a href="#jobs" class="nav__link">Work Experience</a></li>
           <li><a href="#skills" class="nav__link">Skills</a></li>
           <li><a href="#projects" class="nav__link">Selected Projects</a></li>
@@ -76,6 +77,11 @@
   <a href="https://github.com/veronika181" 
      class="github" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer">
     <img src="images/github.png" alt="GitHub logo" class="icon" width="40" height="40" loading="lazy" decoding="async">
+  </a>
+
+  <!-- E-mail -->
+  <a href="mailto:veronika.obrtelova@seznam.cz" class="email" aria-label="Email">
+    <img src="images/email.svg" alt="Email icon" class="icon" width="40" height="40" loading="lazy" decoding="async">
   </a>
 
   <!-- Telefon -->
@@ -119,84 +125,59 @@
     <!--==================== TESTING STORIES ====================-->
     <section class="stories section" id="stories">
       <h2 class="section__title"><span>Testing</span> Stories</h2>
-      <p class="stories__intro">Each project starts with a question. Here is what I tested, what I found and the test that proves it.</p>
+      <p class="stories__intro">Five examples of testing: the question, how it was tested and what the tests found.</p>
       <div class="container stories__grid">
         <article class="story story--wide">
-          <p class="story__tag">Playwright · TypeScript · axe-core</p>
+          <p class="story__tag">Automated tests of this website · Playwright, TypeScript</p>
           <h3 class="story__question">Does this website still work this morning?</h3>
-          <p>This portfolio is tested by its own Playwright suite: navigation, content, links, accessibility, SEO, responsive layout and a performance budget, in Chrome, Firefox, Safari, Android and iPhone. It runs on every change and every morning against the live site.</p>
-          <p class="story__found"><strong>Result:</strong> Found on this very site: a CV button whose screen-reader name differed from its visible label (WCAG 2.5.3), a jump to Contact that stopped short on iPhone because lazy images had no height, and a meta description too long for Google.</p>
+          <p>Automated tests open this website every morning and after every change. They check the menu, links, texts, accessibility and loading speed in Chrome, Firefox and Safari, and on Android and iPhone screens.</p>
+          <p class="story__found"><strong>Result:</strong> The tests found three problems here, all fixed now: a screen reader announced the CV button under a different name, the Contact link stopped too early on iPhone, and the page description was too long for Google.</p>
           <div class="story__links">
-            <a href="https://github.com/Veronika181/PortfolioTests/blob/main/tests/accessibility.spec.ts" target="_blank" rel="noopener noreferrer">Read the accessibility test</a>
-            <a href="https://github.com/Veronika181/PortfolioTests/actions/workflows/playwright.yml" target="_blank" rel="noopener noreferrer">See the daily runs</a>
-            <a href="https://github.com/Veronika181/PortfolioTests" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a href="https://github.com/Veronika181/PortfolioTests/blob/main/tests/accessibility.spec.ts" target="_blank" rel="noopener noreferrer" aria-label="Read the accessibility test – Playwright portfolio tests (opens in a new tab)">Read the accessibility test<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/PortfolioTests/actions/workflows/playwright.yml" target="_blank" rel="noopener noreferrer" aria-label="See the daily runs – Playwright portfolio tests (opens in a new tab)">See the daily runs<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/PortfolioTests" target="_blank" rel="noopener noreferrer" aria-label="Repository – Playwright portfolio tests (opens in a new tab)">Repository<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="story story--wide">
-          <p class="story__tag">SEPA · ISO 20022 · SOAP · SQL</p>
+          <p class="story__tag">Payment API tests · SEPA, XML, SOAP, SQL</p>
           <h3 class="story__question">Does an instant payment of 100,000.01 EUR really get rejected?</h3>
-          <p>A simulated bank payment service, tested through every door: JSON, ISO 20022 <code>pain.001</code> XML checked against an XSD, a SOAP status service and events in Kafka. Boundary values, duplicates and blocked accounts, with balances checked by SQL. A risk-based test strategy decides what is tested first, and the same pipeline runs in GitHub Actions and GitLab CI with a real Kafka broker.</p>
-          <p class="story__found"><strong>Result:</strong> Found a defect in the service itself: an XML message with an undefined entity crashed validation with HTTP 500 instead of a proper FF01 rejection. To prove the 92 tests can catch bugs, four faults were planted by hand, and every one made a test fail.</p>
+          <p>This project tests a simulated bank service. Its limit for one instant payment is 100,000 EUR, so the tests send exactly the limit, and then one cent more. They also try duplicate payments and blocked accounts, and check the balances in the database with SQL.</p>
+          <p class="story__found"><strong>Result:</strong> The tests found a real bug: a faulty XML message crashed the service (error 500) instead of being rejected. Four more bugs were added on purpose to check the tests, and the tests caught all four.</p>
           <div class="story__links">
-            <a href="https://github.com/Veronika181/payment-api-tests/blob/main/tests/test_payments_api.py" target="_blank" rel="noopener noreferrer">Read the payment tests</a>
-            <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-strategy.md" target="_blank" rel="noopener noreferrer">Test strategy</a>
-            <a href="https://github.com/Veronika181/payment-api-tests" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a href="https://github.com/Veronika181/payment-api-tests/blob/main/tests/test_payments_api.py" target="_blank" rel="noopener noreferrer" aria-label="Read the payment tests – Payment API Tests (opens in a new tab)">Read the payment tests<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-strategy.md" target="_blank" rel="noopener noreferrer" aria-label="Test strategy – Payment API Tests (opens in a new tab)">Test strategy<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/payment-api-tests" target="_blank" rel="noopener noreferrer" aria-label="Repository – Payment API Tests (opens in a new tab)">Repository<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="story">
-          <p class="story__tag">Manual · exploratory · accessibility</p>
+          <p class="story__tag">Manual testing · Czech motorway vignette website</p>
           <h3 class="story__question">Do the English pages speak English to a screen reader?</h3>
-          <p>20 test cases on edalnice.gov.cz in production, designed with equivalence partitioning, boundary values and exploratory sessions, without ever completing a real purchase.</p>
-          <p class="story__found"><strong>Result:</strong> 2 defects reported: Czech <code>aria-label</code>s on the English and German pages, and a translation key used as an image alt text.</p>
+          <p>Manual testing of the public website edalnice.gov.cz: 20 planned test cases and exploratory testing, without ever completing a real purchase.</p>
+          <p class="story__found"><strong>Result:</strong> Two bugs reported. On the English and German pages, a screen reader reads some labels in Czech. One image has a technical code instead of a description.</p>
           <div class="story__links">
-            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/bug-reports/BUG-002-czech-aria-labels-in-other-languages.md" target="_blank" rel="noopener noreferrer">Read the bug report</a>
-            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/docs/test-summary-report.md" target="_blank" rel="noopener noreferrer">Test summary report</a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/bug-reports/BUG-002-czech-aria-labels-in-other-languages.md" target="_blank" rel="noopener noreferrer" aria-label="Read the bug report – Manual Testing – eDálnice (opens in a new tab)">Read the bug report<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/docs/test-summary-report.md" target="_blank" rel="noopener noreferrer" aria-label="Test summary report – Manual Testing – eDálnice (opens in a new tab)">Test summary report<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="story">
-          <p class="story__tag">SQL · pytest</p>
+          <p class="story__tag">SQL data checks · Python, pytest</p>
           <h3 class="story__question">Can one car pay twice for the same days?</h3>
-          <p>11 SQL checks over a model vignette e-shop database, from licence plate format to payments without an order. The hardest one uses a self-join to find overlapping paid vignettes.</p>
-          <p class="story__found"><strong>Result:</strong> The checks are tested too: each must find exactly the planted defects and return nothing once the data is fixed, so there are no false alarms.</p>
+          <p>A model database of a vignette e-shop and 11 SQL queries that look for wrong data: a licence plate in a bad format, a payment without an order, or two paid vignettes for the same car and the same days.</p>
+          <p class="story__found"><strong>Result:</strong> Each query finds exactly the errors planted in the data, and nothing once the data is fixed. That means no false alarms.</p>
           <div class="story__links">
-            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/sql/checks.sql" target="_blank" rel="noopener noreferrer">Read the SQL checks</a>
-            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/tests/test_sql_checks.py" target="_blank" rel="noopener noreferrer">Read the pytest suite</a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/sql/checks.sql" target="_blank" rel="noopener noreferrer" aria-label="Read the SQL checks – Manual Testing – eDálnice (opens in a new tab)">Read the SQL checks<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/tests/test_sql_checks.py" target="_blank" rel="noopener noreferrer" aria-label="Read the pytest suite – Manual Testing – eDálnice (opens in a new tab)">Read the pytest suite<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="story">
-          <p class="story__tag">Python · Claude API · LLM evals</p>
+          <p class="story__tag">Testing AI output · Python, Claude API</p>
           <h3 class="story__question">How do you test an answer that is never the same twice?</h3>
-          <p>Claude designs test cases from a user story. Its output is checked by a strict schema, deterministic quality rules and an independent LLM judge that must score the suite at least 4 out of 5.</p>
-          <p class="story__found"><strong>Result:</strong> The judge is tested as well: a deliberately weak suite must score 2 or less, otherwise the judge would approve anything.</p>
+          <p>Claude writes test cases from a user story, and each answer is different. So the tests do not compare exact text. They check the structure and quality rules, and a separate AI judge must score the answer at least 4 out of 5.</p>
+          <p class="story__found"><strong>Result:</strong> The judge is tested too: when it gets a weak answer on purpose, it must score it 2 or less.</p>
           <div class="story__links">
-            <a href="https://github.com/Veronika181/claude-test-assistant/blob/main/tests/evals/test_llm_evals.py#L51-L73" target="_blank" rel="noopener noreferrer">Read the judge meta-test</a>
-            <a href="https://github.com/Veronika181/claude-test-assistant" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a href="https://github.com/Veronika181/claude-test-assistant/blob/main/tests/evals/test_llm_evals.py#L51-L73" target="_blank" rel="noopener noreferrer" aria-label="Read the judge meta-test – AI Test Assistant (opens in a new tab)">Read the judge meta-test<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/claude-test-assistant" target="_blank" rel="noopener noreferrer" aria-label="Repository – AI Test Assistant (opens in a new tab)">Repository<span class="ext" aria-hidden="true">↗</span></a>
           </div>
-        </article>
-      </div>
-    </section>
-
-    <!--==================== FEATURED ====================-->
-    <section class="featured section">
-      <h2 class="section__title"><span>Featured</span> Highlights</h2>
-      <div class="container featured__grid grid">
-        <article class="featured__card">
-          <h3>Payment API Tests</h3>
-          <p>A simulated SEPA payment service tested over REST, ISO 20022 XML, SOAP and SQL: instant payment limits, duplicates, blocked accounts and a risk-based test strategy. An XXE test found a real defect.</p>
-          <a href="https://github.com/Veronika181/payment-api-tests" target="_blank" rel="noopener noreferrer">View repository</a>
-          <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-strategy.md" target="_blank" rel="noopener noreferrer">Test strategy</a>
-        </article>
-        <article class="featured__card">
-          <h3>Playwright + TypeScript</h3>
-          <p>My own Playwright suite that tests this website in 5 browsers: content, links, accessibility, SEO, responsive layout and a performance budget, on every change and every morning.</p>
-          <a href="https://github.com/Veronika181/PortfolioTests" target="_blank" rel="noopener noreferrer">View repository</a>
-          <a href="https://github.com/Veronika181/PortfolioTests/actions/workflows/playwright.yml" target="_blank" rel="noopener noreferrer">Daily runs</a>
-        </article>
-        <article class="featured__card">
-          <h3>Selenium + Java Framework</h3>
-          <p>My own Selenium + Java + TestNG framework for the Czech motorway vignette e-shop: Page Object Model, parallel runs on Selenium Grid in Docker, data providers and Allure reports from CI.</p>
-          <a href="https://github.com/Veronika181/selenium-java-edalnice" target="_blank" rel="noopener noreferrer">View repository</a>
-          <a href="https://veronika181.github.io/selenium-java-edalnice/" target="_blank" rel="noopener noreferrer">Allure report</a>
         </article>
       </div>
     </section>
@@ -263,6 +244,20 @@
   </div>
 </section>
 
+    <!--==================== EDUCATION ====================-->
+    <section class="education section" id="education">
+      <h2 class="section__title"><span>Education</span></h2>
+      <ul class="container education__list">
+        <li class="education__item">
+          <img src="images/czechitas.png" alt="Czechitas logo" width="48" height="48" loading="lazy" decoding="async">
+          <div><h3>Czechitas – Digital Academy: Software Testing</h3><p>Intensive course focused on software quality and testing.</p></div>
+        </li>
+        <li class="education__item">
+          <img src="images/pyladies.png" alt="PyLadies logo" width="88" height="24" loading="lazy" decoding="async">
+          <div><h3>PyLadies Ostrava</h3><p>Beginner's Python programming course.</p></div>
+        </li>
+      </ul>
+    </section>
 
     <!--==================== SKILLS ====================-->
     <section class="services section" id="skills">
@@ -319,14 +314,14 @@
             <img src="images/cover-manual.jpg" alt="Manual testing project: test plan, test cases, bug reports and SQL checks" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Manual Testing – eDálnice</h4>
             <p>Test plan, 20 test cases with results, bug reports with evidence and a test summary report for edalnice.gov.cz. Two real accessibility and localisation defects found.</p>
-            <a href="https://github.com/Veronika181/manual-testing-edalnice" target="_blank" rel="noopener noreferrer">View documentation</a>
-            <a href="https://github.com/Veronika181/manual-testing-edalnice/tree/main/bug-reports" target="_blank" rel="noopener noreferrer">Bug reports</a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice" target="_blank" rel="noopener noreferrer" aria-label="View documentation – Manual Testing – eDálnice (opens in a new tab)">View documentation<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/tree/main/bug-reports" target="_blank" rel="noopener noreferrer" aria-label="Bug reports – Manual Testing – eDálnice (opens in a new tab)">Bug reports<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/edalnice.png" alt="eDálnice logo" class="project__logo project__media" width="120" height="94" loading="lazy" decoding="async">
             <h4>SQL Data-Quality Checks</h4>
             <p>Model database of a vignette e-shop and 11 SQL checks (joins, self-join, NOT EXISTS, GROUP BY / HAVING, ROLLBACK) that find planted data defects, tested by pytest in CI.</p>
-            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/sql/checks.sql" target="_blank" rel="noopener noreferrer">View SQL</a>
+            <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/sql/checks.sql" target="_blank" rel="noopener noreferrer" aria-label="View SQL – SQL Data-Quality Checks (opens in a new tab)">View SQL<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
@@ -338,35 +333,35 @@
             <img src="images/cover-portfoliotests.jpg" alt="Playwright test suite for this website: content, accessibility, SEO and performance tests passing" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Playwright + TypeScript (PortfolioTests)</h4>
             <p>My own Playwright suite that tests this website: navigation, content, links, accessibility with axe-core, SEO, responsive layout and a performance budget in Chrome, Firefox, Safari, Android and iPhone, on every change and every morning.</p>
-            <a href="https://github.com/Veronika181/PortfolioTests" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://github.com/Veronika181/PortfolioTests/actions/workflows/playwright.yml" target="_blank" rel="noopener noreferrer">Daily runs</a>
+            <a href="https://github.com/Veronika181/PortfolioTests" target="_blank" rel="noopener noreferrer" aria-label="View code – Playwright + TypeScript (PortfolioTests) (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/PortfolioTests/actions/workflows/playwright.yml" target="_blank" rel="noopener noreferrer" aria-label="Daily runs – Playwright + TypeScript (PortfolioTests) (opens in a new tab)">Daily runs<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/cover-selenium.jpg" alt="Selenium + Java + TestNG framework with Page Object Model and Selenium Grid" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Selenium + Java + TestNG</h4>
             <p>Maven framework for edalnice.gov.cz: Page Object Model, parallel runs, data providers, Selenium Grid in Docker (Chrome, Edge), Allure report with screenshots and CI in GitHub Actions.</p>
-            <a href="https://github.com/Veronika181/selenium-java-edalnice" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://veronika181.github.io/selenium-java-edalnice/" target="_blank" rel="noopener noreferrer">Allure report</a>
-            <a href="https://edalnice.gov.cz" target="_blank" rel="noopener noreferrer">Tested site</a>
+            <a href="https://github.com/Veronika181/selenium-java-edalnice" target="_blank" rel="noopener noreferrer" aria-label="View code – Selenium + Java + TestNG (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://veronika181.github.io/selenium-java-edalnice/" target="_blank" rel="noopener noreferrer" aria-label="Allure report – Selenium + Java + TestNG (opens in a new tab)">Allure report<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://edalnice.gov.cz" target="_blank" rel="noopener noreferrer" aria-label="Tested site – Selenium + Java + TestNG (opens in a new tab)">Tested site<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/edalnice.png" alt="Automated testing logo" class="project__logo project__media" width="120" height="94" loading="lazy" decoding="async">
             <h4>Selenium + Python + pytest</h4>
             <p>Selenium + Python + pytest tests for edalnice.gov.cz built with Page Object Model and stable data-testid locators.</p>
-            <a href="https://github.com/Veronika181/AutomationTesting_OwnProject" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://edalnice.gov.cz" target="_blank" rel="noopener noreferrer">Tested site</a>
+            <a href="https://github.com/Veronika181/AutomationTesting_OwnProject" target="_blank" rel="noopener noreferrer" aria-label="View code – Selenium + Python + pytest (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://edalnice.gov.cz" target="_blank" rel="noopener noreferrer" aria-label="Tested site – Selenium + Python + pytest (opens in a new tab)">Tested site<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/cover-ai.jpg" alt="AI test assistant: Claude designs test cases and pytest checks its output" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>AI Test Assistant (Claude)</h4>
             <p>Claude designs test cases from user stories, and pytest tests the AI output itself: structured output, quality rules, LLM-as-judge and evals in CI.</p>
-            <a href="https://github.com/Veronika181/claude-test-assistant" target="_blank" rel="noopener noreferrer">View code</a>
+            <a href="https://github.com/Veronika181/claude-test-assistant" target="_blank" rel="noopener noreferrer" aria-label="View code – AI Test Assistant (Claude) (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/playwright.png" alt="Playwright logo" class="project__logo project__media" width="120" height="74" loading="lazy" decoding="async">
             <h4>Playwright Course Project (Udemy)</h4>
             <p>E2E, API and BDD tests in JavaScript and TypeScript written during a Udemy course, on its practice sites: Page Object Model, fixtures, network mocking and Cucumber.</p>
-            <a href="https://github.com/Veronika181/Playwright_project" target="_blank" rel="noopener noreferrer">View code</a>
+            <a href="https://github.com/Veronika181/Playwright_project" target="_blank" rel="noopener noreferrer" aria-label="View code – Playwright Course Project (Udemy) (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
@@ -378,22 +373,22 @@
             <img src="images/cover-payment.jpg" alt="Payment API tests: SEPA instant payments over REST, ISO 20022 XML, SOAP and SQL" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Payment API Tests (SEPA)</h4>
             <p>pytest suite for a simulated SEPA payment service: SCT and SCT Inst over REST, ISO 20022 pain.001/pacs.002 with XSD and XPath, SOAP via WSDL, Kafka events and SQL checks, in GitHub Actions and GitLab CI.</p>
-            <a href="https://github.com/Veronika181/payment-api-tests" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-cases.md" target="_blank" rel="noopener noreferrer">Test cases</a>
+            <a href="https://github.com/Veronika181/payment-api-tests" target="_blank" rel="noopener noreferrer" aria-label="View code – Payment API Tests (SEPA) (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-cases.md" target="_blank" rel="noopener noreferrer" aria-label="Test cases – Payment API Tests (SEPA) (opens in a new tab)">Test cases<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/rest-assured-allure.jpg" alt="Allure report of the REST Assured API tests" class="project__cover" width="480" height="300" loading="lazy" decoding="async">
             <h4>REST Assured + Java</h4>
             <p>API tests for the Restful Booker API: REST Assured + TestNG, auth, CRUD, JSON Schema validation and negative security tests, with an Allure report from CI.</p>
-            <a href="https://github.com/Veronika181/rest-assured-api-tests" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://veronika181.github.io/rest-assured-api-tests/" target="_blank" rel="noopener noreferrer">Allure report</a>
+            <a href="https://github.com/Veronika181/rest-assured-api-tests" target="_blank" rel="noopener noreferrer" aria-label="View code – REST Assured + Java (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://veronika181.github.io/rest-assured-api-tests/" target="_blank" rel="noopener noreferrer" aria-label="Allure report – REST Assured + Java (opens in a new tab)">Allure report<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/postman.png" alt="Postman logo" class="project__logo project__media" width="120" height="90" loading="lazy" decoding="async">
             <h4>Postman + Newman</h4>
             <p>Postman collections run by Newman in GitHub Actions: data-driven tests, JSON Schema checks and documented API bugs, with HTML reports.</p>
-            <a href="https://github.com/Veronika181/postman-api-tests" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://veronika181.github.io/postman-api-tests/" target="_blank" rel="noopener noreferrer">Test report</a>
+            <a href="https://github.com/Veronika181/postman-api-tests" target="_blank" rel="noopener noreferrer" aria-label="View code – Postman + Newman (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://veronika181.github.io/postman-api-tests/" target="_blank" rel="noopener noreferrer" aria-label="Test report – Postman + Newman (opens in a new tab)">Test report<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
@@ -405,49 +400,32 @@
             <img src="images/cover-web-design.jpg" alt="Web design portfolio: interfaces designed in Figma and built in HTML, CSS and JavaScript" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Web Design Portfolio</h4>
             <p>My second portfolio, about design: the CalorieTracker case study from three Figma versions to the finished website, and other websites I designed and built.</p>
-            <a href="https://veronika181.github.io/web-design/" target="_blank" rel="noopener noreferrer">View portfolio</a>
+            <a href="https://veronika181.github.io/web-design/" target="_blank" rel="noopener noreferrer" aria-label="View portfolio – Web Design Portfolio (opens in a new tab)">View portfolio<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/Caloriecalculator.png" alt="Calorie calculator logo" class="project__logo project__media" width="120" height="95" loading="lazy" decoding="async">
             <h4>Calorie App</h4>
-            <p>Nutrient calculator in HTML, CSS and JavaScript: set daily kcal and a macro ratio, get grams per meal, a daily plan and a shopping list. 79 Playwright + TypeScript tests on desktop and mobile, including WCAG 2.1 AA accessibility checks (axe-core) in light and dark mode, and a written test strategy.</p>
-            <a href="https://github.com/Veronika181/--Calorie-calculator-app--" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://veronika181.github.io/--Calorie-calculator-app--/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <p>Nutrient calculator in HTML, CSS and JavaScript: set daily kcal and a macro ratio, get grams per meal and food portions. Tested with Playwright + TypeScript on desktop and mobile.</p>
+            <a href="https://github.com/Veronika181/--Calorie-calculator-app--" target="_blank" rel="noopener noreferrer" aria-label="View code – Calorie App (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://veronika181.github.io/--Calorie-calculator-app--/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo – Calorie App (opens in a new tab)">Live Demo<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/cover-meal-planner.jpg" alt="Meal Planner app: daily plan with a calorie ring, macros and water tracking" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Meal Planner</h4>
             <p>Meal planner that also works offline, built in vanilla JavaScript with an AI assistant (Claude): weekly plan, shopping list and progress charts. Playwright + TypeScript tests on desktop and mobile check calculations, saved data, offline mode and accessibility (axe-core). In Czech.</p>
-            <a href="https://github.com/Veronika181/jidelnicek" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://veronika181.github.io/jidelnicek/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a href="https://github.com/Veronika181/jidelnicek" target="_blank" rel="noopener noreferrer" aria-label="View code – Meal Planner (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://veronika181.github.io/jidelnicek/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo – Meal Planner (opens in a new tab)">Live Demo<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/weather.png" alt="Weather app logo" class="project__logo project__media" width="120" height="81" loading="lazy" decoding="async">
             <h4>Weather App</h4>
             <p>Responsive weather dashboard using the OpenWeatherMap API.</p>
-            <a href="https://github.com/Veronika181/Weather-app" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="https://veronikaweatherapp.netlify.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a href="https://github.com/Veronika181/Weather-app" target="_blank" rel="noopener noreferrer" aria-label="View code – Weather App (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://veronikaweatherapp.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo – Weather App (opens in a new tab)">Live Demo<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
 
-      <div class="projects__category">
-        <h3>Courses & Education</h3>
-        <div class="projects__container container grid">
-          <div class="projects__item">
-            <img src="images/czechitas.png" alt="Czechitas logo" class="project__logo project__media" width="120" height="120" loading="lazy" decoding="async">
-            <h4>Czechitas</h4>
-            <p>Digital Academy: Software Testing – an intensive course focused on software quality and testing.</p>
-            <a href="https://www.czechitas.cz/kurzy/digitalni-akademie-testovani" target="_blank" rel="noopener noreferrer">Course page</a>
-          </div>
-          <div class="projects__item">
-            <img src="images/pyladies.png" alt="Pyladies logo" class="project__logo project__media" width="120" height="33" loading="lazy" decoding="async">
-            <h4>Pyladies</h4>
-            <p>Beginner's Python programming course in Ostrava.</p>
-            <a href="https://pyladies.cz/ostrava/" target="_blank" rel="noopener noreferrer">Course page</a>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!--==================== CONTACT ====================-->
@@ -459,7 +437,11 @@
           <div class="contact__methods">
             <div class="contact__method">
               <strong>Email</strong>
-              <a href="mailto:veronika.obrtelova@seznam.cz" class="contact__link">veronika.obrtelova@seznam.cz</a>
+              <div class="contact__copy-row">
+                <a href="mailto:veronika.obrtelova@seznam.cz" class="contact__link" id="contact-email">veronika.obrtelova@seznam.cz</a>
+                <button type="button" class="contact__copy" id="copy-email" aria-label="Copy email address" aria-describedby="copy-email-status">Copy</button>
+              </div>
+              <span class="contact__copy-status" id="copy-email-status" role="status" aria-live="polite"></span>
             </div>
             <div class="contact__method">
               <strong>Phone</strong>
@@ -478,6 +460,8 @@
       </div>
     </section>
   </main>
+
+  <a href="#main" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</a>
 
   <!--==================== FOOTER ====================-->
   <footer class="footer grid">
