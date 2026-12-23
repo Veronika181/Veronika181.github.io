@@ -101,22 +101,22 @@
     <!--==================== ABOUT ====================-->
     <section class="about section" id="about">
       <h2 class="section__title"><span>About</span> Me</h2>
-      <p class="about__intro" id="homeText">I combine thorough manual testing with test automation: I design test cases, explore edge cases and verify data in the UI, API and database (SQL), and I build stable, maintainable automated tests using Selenium WebDriver with Java and Playwright. I also use AI (Claude) in testing – to draft test cases from requirements and to write and fix automated tests. I integrate tests into CI/CD workflows, improve test stability and support teams with clear bug reports and quality strategy.</p>
+      <p class="about__intro" id="homeText">I test web and mobile apps by hand and with automated tests. I check the UI, the API and the data in the database, and I write clear bug reports.</p>
       <div class="container about__grid grid">
         <div class="about__item">
           <h3>My story</h3>
-          <p>I came to software testing from public administration – at the State Land Office I worked with land adjustment documentation, where precision and careful checking were part of every day. That attention to detail led me to the Czechitas Digital Academy for testing and the PyLadies Python course.</p>
-          <p>I started as a manual QA specialist testing iOS, Android and web banking apps at Creditas Bank, including domestic, SEPA and SWIFT payments. Today I work as a QA Engineer at O2 IT Services on LPIS, the nationwide GIS system of the Czech Ministry of Agriculture, where I test the web UI, APIs and data (SQL), build automated tests in Java and Selenium and work with Playwright. I recently started writing and fixing automated tests with the help of AI (Claude).</p>
-          <p>Besides testing, I also design apps and websites: I take them from Figma sketches to working pages, like my nutrient calculator CalorieTracker, and design brand materials. You can see them in my <a href="web-design/">web design portfolio</a>.</p>
+          <p>I came to testing from the State Land Office, where every document had to be exact. Then I completed the Czechitas Digital Academy for testing and the PyLadies Python course.</p>
+          <p>I started at Creditas Bank, testing mobile and web banking and payments. Now I work at O2 IT Services on LPIS, the map system of the Czech Ministry of Agriculture. I test by hand, write automated tests in Java and Selenium, and use AI (Claude) to write and fix tests.</p>
+          <p>I also design apps and websites. See my <a href="web-design/">web design portfolio</a>.</p>
         </div>
         <div class="about__item" id="approach">
           <h3>How I approach test automation</h3>
           <ul>
-            <li><strong>Risk first:</strong> automate the critical user journeys and the most frequent regressions before anything else.</li>
-            <li><strong>Maintainable structure:</strong> Page Object Model and reusable components, so a UI change means one fix, not fifty.</li>
-            <li><strong>Stable tests:</strong> no fixed sleeps – explicit waits and independent test data, so a failure always means a real problem.</li>
-            <li><strong>Fast feedback:</strong> tests run in CI/CD on every change, not just before a release.</li>
-            <li><strong>Clear reporting:</strong> every bug comes with steps to reproduce, expected vs. actual result and evidence.</li>
+            <li><strong>Risk first:</strong> I automate the most important user steps first.</li>
+            <li><strong>Easy to maintain:</strong> when the page changes, I fix the test in one place.</li>
+            <li><strong>Stable tests:</strong> a failed test should mean a real problem.</li>
+            <li><strong>Fast feedback:</strong> tests run on every change, not only before a release.</li>
+            <li><strong>Clear reports:</strong> every bug has steps, expected and actual result, and evidence.</li>
           </ul>
         </div>
       </div>
@@ -303,14 +303,14 @@
           <div class="projects__item">
             <img src="images/cover-manual.jpg" alt="Manual testing project: test plan, test cases, bug reports and SQL checks" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Manual Testing – eDálnice</h4>
-            <p>Test plan, 20 test cases with results, bug reports with evidence and a test summary report for edalnice.gov.cz. Two real accessibility and localisation defects found.</p>
+            <p>Manual testing of the Czech motorway vignette website: test plan, 20 test cases and a final report. Two real bugs found.</p>
             <a href="https://github.com/Veronika181/manual-testing-edalnice" target="_blank" rel="noopener noreferrer" aria-label="View documentation – Manual Testing – eDálnice (opens in a new tab)">View documentation<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://github.com/Veronika181/manual-testing-edalnice/tree/main/bug-reports" target="_blank" rel="noopener noreferrer" aria-label="Bug reports – Manual Testing – eDálnice (opens in a new tab)">Bug reports<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/edalnice.png" alt="eDálnice logo" class="project__logo project__media" width="120" height="94" loading="lazy" decoding="async">
             <h4>SQL Data-Quality Checks</h4>
-            <p>Model database of a vignette e-shop and 11 SQL checks (joins, self-join, NOT EXISTS, GROUP BY / HAVING, ROLLBACK) that find planted data defects, tested by pytest in CI.</p>
+            <p>11 SQL queries that find wrong data in a model e-shop database.</p>
             <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/sql/checks.sql" target="_blank" rel="noopener noreferrer" aria-label="View SQL – SQL Data-Quality Checks (opens in a new tab)">View SQL<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -322,14 +322,14 @@
           <div class="projects__item">
             <img src="images/cover-portfoliotests.jpg" alt="Playwright test suite for this website: content, accessibility, SEO and performance tests passing" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Playwright + TypeScript (PortfolioTests)</h4>
-            <p>My own Playwright suite that tests this website: navigation, content, links, accessibility with axe-core, SEO, responsive layout and a performance budget in Chrome, Firefox, Safari, Android and iPhone, on every change and every morning.</p>
+            <p>Automated tests of this website. They run every morning and after every change, in 5 browser setups.</p>
             <a href="https://github.com/Veronika181/PortfolioTests" target="_blank" rel="noopener noreferrer" aria-label="View code – Playwright + TypeScript (PortfolioTests) (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://github.com/Veronika181/PortfolioTests/actions/workflows/playwright.yml" target="_blank" rel="noopener noreferrer" aria-label="Daily runs – Playwright + TypeScript (PortfolioTests) (opens in a new tab)">Daily runs<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/cover-selenium.jpg" alt="Selenium + Java + TestNG framework with Page Object Model and Selenium Grid" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Selenium + Java + TestNG</h4>
-            <p>Maven framework for edalnice.gov.cz: Page Object Model, parallel runs, data providers, Selenium Grid in Docker (Chrome, Edge), Allure report with screenshots and CI in GitHub Actions.</p>
+            <p>Automated tests of the Czech motorway vignette website in Java, with a test report online.</p>
             <a href="https://github.com/Veronika181/selenium-java-edalnice" target="_blank" rel="noopener noreferrer" aria-label="View code – Selenium + Java + TestNG (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://veronika181.github.io/selenium-java-edalnice/" target="_blank" rel="noopener noreferrer" aria-label="Allure report – Selenium + Java + TestNG (opens in a new tab)">Allure report<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://edalnice.gov.cz" target="_blank" rel="noopener noreferrer" aria-label="Tested site – Selenium + Java + TestNG (opens in a new tab)">Tested site<span class="ext" aria-hidden="true">↗</span></a>
@@ -337,20 +337,20 @@
           <div class="projects__item">
             <img src="images/edalnice.png" alt="Automated testing logo" class="project__logo project__media" width="120" height="94" loading="lazy" decoding="async">
             <h4>Selenium + Python + pytest</h4>
-            <p>Selenium + Python + pytest tests for edalnice.gov.cz built with Page Object Model and stable data-testid locators.</p>
+            <p>Automated tests of the same vignette website, written in Python.</p>
             <a href="https://github.com/Veronika181/AutomationTesting_OwnProject" target="_blank" rel="noopener noreferrer" aria-label="View code – Selenium + Python + pytest (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://edalnice.gov.cz" target="_blank" rel="noopener noreferrer" aria-label="Tested site – Selenium + Python + pytest (opens in a new tab)">Tested site<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/cover-ai.jpg" alt="AI test assistant: Claude designs test cases and pytest checks its output" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>AI Test Assistant (Claude)</h4>
-            <p>Claude designs test cases from user stories, and pytest tests the AI output itself: structured output, quality rules, LLM-as-judge and evals in CI.</p>
+            <p>Claude writes test cases from a user story, and automated tests check the quality of its answers.</p>
             <a href="https://github.com/Veronika181/claude-test-assistant" target="_blank" rel="noopener noreferrer" aria-label="View code – AI Test Assistant (Claude) (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/playwright.png" alt="Playwright logo" class="project__logo project__media" width="120" height="74" loading="lazy" decoding="async">
             <h4>Playwright Course Project (Udemy)</h4>
-            <p>E2E, API and BDD tests in JavaScript and TypeScript written during a Udemy course, on its practice sites: Page Object Model, fixtures, network mocking and Cucumber.</p>
+            <p>Tests of web pages and APIs in JavaScript and TypeScript, written during a Udemy course.</p>
             <a href="https://github.com/Veronika181/Playwright_project" target="_blank" rel="noopener noreferrer" aria-label="View code – Playwright Course Project (Udemy) (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -362,21 +362,21 @@
           <div class="projects__item">
             <img src="images/cover-payment.jpg" alt="Payment API tests: SEPA instant payments over REST, ISO 20022 XML, SOAP and SQL" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Payment API Tests (SEPA)</h4>
-            <p>pytest suite for a simulated SEPA payment service: SCT and SCT Inst over REST, ISO 20022 pain.001/pacs.002 with XSD and XPath, SOAP via WSDL, Kafka events and SQL checks, in GitHub Actions and GitLab CI.</p>
+            <p>Tests of a simulated bank service: SEPA and instant payments, limits, duplicates and blocked accounts.</p>
             <a href="https://github.com/Veronika181/payment-api-tests" target="_blank" rel="noopener noreferrer" aria-label="View code – Payment API Tests (SEPA) (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-cases.md" target="_blank" rel="noopener noreferrer" aria-label="Test cases – Payment API Tests (SEPA) (opens in a new tab)">Test cases<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/rest-assured-allure.jpg" alt="Allure report of the REST Assured API tests" class="project__cover" width="480" height="300" loading="lazy" decoding="async">
             <h4>REST Assured + Java</h4>
-            <p>API tests for the Restful Booker API: REST Assured + TestNG, auth, CRUD, JSON Schema validation and negative security tests, with an Allure report from CI.</p>
+            <p>API tests of a hotel booking demo service in Java, with a test report online.</p>
             <a href="https://github.com/Veronika181/rest-assured-api-tests" target="_blank" rel="noopener noreferrer" aria-label="View code – REST Assured + Java (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://veronika181.github.io/rest-assured-api-tests/" target="_blank" rel="noopener noreferrer" aria-label="Allure report – REST Assured + Java (opens in a new tab)">Allure report<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/postman.png" alt="Postman logo" class="project__logo project__media" width="120" height="90" loading="lazy" decoding="async">
             <h4>Postman + Newman</h4>
-            <p>Postman collections run by Newman in GitHub Actions: data-driven tests, JSON Schema checks and documented API bugs, with HTML reports.</p>
+            <p>API tests in Postman that run automatically, with a test report and a list of the bugs found.</p>
             <a href="https://github.com/Veronika181/postman-api-tests" target="_blank" rel="noopener noreferrer" aria-label="View code – Postman + Newman (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://veronika181.github.io/postman-api-tests/" target="_blank" rel="noopener noreferrer" aria-label="Test report – Postman + Newman (opens in a new tab)">Test report<span class="ext" aria-hidden="true">↗</span></a>
           </div>
@@ -389,27 +389,27 @@
           <div class="projects__item">
             <img src="images/cover-web-design.jpg" alt="Web design portfolio: interfaces designed in Figma and built in HTML, CSS and JavaScript" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Web Design Portfolio</h4>
-            <p>My second portfolio, about design: the CalorieTracker case study from three Figma versions to the finished website, and other websites I designed and built.</p>
+            <p>My second portfolio: websites and apps from the first design to the finished page.</p>
             <a href="https://veronika181.github.io/web-design/" target="_blank" rel="noopener noreferrer" aria-label="View portfolio – Web Design Portfolio (opens in a new tab)">View portfolio<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/Caloriecalculator.png" alt="Calorie calculator logo" class="project__logo project__media" width="120" height="95" loading="lazy" decoding="async">
             <h4>Calorie App</h4>
-            <p>Nutrient calculator in HTML, CSS and JavaScript: set daily kcal and a macro ratio, get grams per meal and food portions. Tested with Playwright + TypeScript on desktop and mobile.</p>
+            <p>A nutrient calculator: set your daily calories and get grams per meal, a daily plan and a shopping list. Checked by 79 automated tests.</p>
             <a href="https://github.com/Veronika181/--Calorie-calculator-app--" target="_blank" rel="noopener noreferrer" aria-label="View code – Calorie App (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://veronika181.github.io/--Calorie-calculator-app--/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo – Calorie App (opens in a new tab)">Live Demo<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/cover-meal-planner.jpg" alt="Meal Planner app: daily plan with a calorie ring, macros and water tracking" class="project__cover" width="800" height="418" loading="lazy" decoding="async">
             <h4>Meal Planner</h4>
-            <p>Meal planner that also works offline, built in vanilla JavaScript with an AI assistant (Claude): weekly plan, shopping list and progress charts. Playwright + TypeScript tests on desktop and mobile check calculations, saved data, offline mode and accessibility (axe-core). In Czech.</p>
+            <p>A weekly meal planner with a shopping list and progress charts. It works offline and was built with AI (Claude). In Czech.</p>
             <a href="https://github.com/Veronika181/jidelnicek" target="_blank" rel="noopener noreferrer" aria-label="View code – Meal Planner (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://veronika181.github.io/jidelnicek/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo – Meal Planner (opens in a new tab)">Live Demo<span class="ext" aria-hidden="true">↗</span></a>
           </div>
           <div class="projects__item">
             <img src="images/weather.png" alt="Weather app logo" class="project__logo project__media" width="120" height="81" loading="lazy" decoding="async">
             <h4>Weather App</h4>
-            <p>Responsive weather dashboard using the OpenWeatherMap API.</p>
+            <p>Current weather and forecast for any city, on desktop and mobile.</p>
             <a href="https://github.com/Veronika181/Weather-app" target="_blank" rel="noopener noreferrer" aria-label="View code – Weather App (opens in a new tab)">View code<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://veronikaweatherapp.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo – Weather App (opens in a new tab)">Live Demo<span class="ext" aria-hidden="true">↗</span></a>
           </div>
