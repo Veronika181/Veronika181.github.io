@@ -125,13 +125,11 @@
     <!--==================== TESTING STORIES ====================-->
     <section class="stories section" id="stories">
       <h2 class="section__title"><span>Testing</span> Stories</h2>
-      <p class="stories__intro">Five examples of testing: the question, how it was tested and what the tests found.</p>
+      <p class="stories__intro">Five questions and what the tests found.</p>
       <div class="container stories__grid">
         <article class="story story--wide">
-          <p class="story__tag">Automated tests of this website · Playwright, TypeScript</p>
           <h3 class="story__question">Does this website still work this morning?</h3>
-          <p>Automated tests open this website every morning and after every change. They check the menu, links, texts, accessibility and loading speed in Chrome, Firefox and Safari, and on Android and iPhone screens.</p>
-          <p class="story__found"><strong>Result:</strong> The tests found three problems here, all fixed now: a screen reader announced the CV button under a different name, the Contact link stopped too early on iPhone, and the page description was too long for Google.</p>
+          <p class="story__found">The tests found three problems, all fixed now: the name of the CV button, the Contact link on iPhone and the page description.</p>
           <div class="story__links">
             <a href="https://github.com/Veronika181/PortfolioTests/blob/main/tests/accessibility.spec.ts" target="_blank" rel="noopener noreferrer" aria-label="Read the accessibility test – Playwright portfolio tests (opens in a new tab)">Read the accessibility test<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://github.com/Veronika181/PortfolioTests/actions/workflows/playwright.yml" target="_blank" rel="noopener noreferrer" aria-label="See the daily runs – Playwright portfolio tests (opens in a new tab)">See the daily runs<span class="ext" aria-hidden="true">↗</span></a>
@@ -139,10 +137,8 @@
           </div>
         </article>
         <article class="story story--wide">
-          <p class="story__tag">Payment API tests · SEPA, XML, SOAP, SQL</p>
           <h3 class="story__question">Does an instant payment of 100,000.01 EUR really get rejected?</h3>
-          <p>This project tests a simulated bank service. Its limit for one instant payment is 100,000 EUR, so the tests send exactly the limit, and then one cent more. They also try duplicate payments and blocked accounts, and check the balances in the database with SQL.</p>
-          <p class="story__found"><strong>Result:</strong> The tests found a real bug: a faulty XML message crashed the service (error 500) instead of being rejected. Four more bugs were added on purpose to check the tests, and the tests caught all four.</p>
+          <p class="story__found">Yes, in a simulated bank service with a 100,000 EUR limit. The tests also found a real bug: a faulty XML message crashed the service.</p>
           <div class="story__links">
             <a href="https://github.com/Veronika181/payment-api-tests/blob/main/tests/test_payments_api.py" target="_blank" rel="noopener noreferrer" aria-label="Read the payment tests – Payment API Tests (opens in a new tab)">Read the payment tests<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://github.com/Veronika181/payment-api-tests/blob/main/docs/test-strategy.md" target="_blank" rel="noopener noreferrer" aria-label="Test strategy – Payment API Tests (opens in a new tab)">Test strategy<span class="ext" aria-hidden="true">↗</span></a>
@@ -150,30 +146,24 @@
           </div>
         </article>
         <article class="story">
-          <p class="story__tag">Manual testing · Czech motorway vignette website</p>
           <h3 class="story__question">Do the English pages speak English to a screen reader?</h3>
-          <p>Manual testing of the public website edalnice.gov.cz: 20 planned test cases and exploratory testing, without ever completing a real purchase.</p>
-          <p class="story__found"><strong>Result:</strong> Two bugs reported. On the English and German pages, a screen reader reads some labels in Czech. One image has a technical code instead of a description.</p>
+          <p class="story__found">Not always. Two bugs reported on edalnice.gov.cz: Czech labels on the English and German pages, and a technical code instead of an image description.</p>
           <div class="story__links">
             <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/bug-reports/BUG-002-czech-aria-labels-in-other-languages.md" target="_blank" rel="noopener noreferrer" aria-label="Read the bug report – Manual Testing – eDálnice (opens in a new tab)">Read the bug report<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/docs/test-summary-report.md" target="_blank" rel="noopener noreferrer" aria-label="Test summary report – Manual Testing – eDálnice (opens in a new tab)">Test summary report<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="story">
-          <p class="story__tag">SQL data checks · Python, pytest</p>
           <h3 class="story__question">Can one car pay twice for the same days?</h3>
-          <p>A model database of a vignette e-shop and 11 SQL queries that look for wrong data: a licence plate in a bad format, a payment without an order, or two paid vignettes for the same car and the same days.</p>
-          <p class="story__found"><strong>Result:</strong> Each query finds exactly the errors planted in the data, and nothing once the data is fixed. That means no false alarms.</p>
+          <p class="story__found">11 SQL checks on a model e-shop database find every planted error, with no false alarms.</p>
           <div class="story__links">
             <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/sql/checks.sql" target="_blank" rel="noopener noreferrer" aria-label="Read the SQL checks – Manual Testing – eDálnice (opens in a new tab)">Read the SQL checks<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://github.com/Veronika181/manual-testing-edalnice/blob/main/tests/test_sql_checks.py" target="_blank" rel="noopener noreferrer" aria-label="Read the pytest suite – Manual Testing – eDálnice (opens in a new tab)">Read the pytest suite<span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="story">
-          <p class="story__tag">Testing AI output · Python, Claude API</p>
           <h3 class="story__question">How do you test an answer that is never the same twice?</h3>
-          <p>Claude writes test cases from a user story, and each answer is different. So the tests do not compare exact text. They check the structure and quality rules, and a separate AI judge must score the answer at least 4 out of 5.</p>
-          <p class="story__found"><strong>Result:</strong> The judge is tested too: when it gets a weak answer on purpose, it must score it 2 or less.</p>
+          <p class="story__found">A separate AI judge scores each answer. The judge is tested too: a weak answer must get 2 or less out of 5.</p>
           <div class="story__links">
             <a href="https://github.com/Veronika181/claude-test-assistant/blob/main/tests/evals/test_llm_evals.py#L51-L73" target="_blank" rel="noopener noreferrer" aria-label="Read the judge meta-test – AI Test Assistant (opens in a new tab)">Read the judge meta-test<span class="ext" aria-hidden="true">↗</span></a>
             <a href="https://github.com/Veronika181/claude-test-assistant" target="_blank" rel="noopener noreferrer" aria-label="Repository – AI Test Assistant (opens in a new tab)">Repository<span class="ext" aria-hidden="true">↗</span></a>
