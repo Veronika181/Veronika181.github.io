@@ -311,51 +311,6 @@ img { display: block; max-width: 100%; height: auto; }
   color: var(--text-color-light);
 }
 
-/*=============== SERVICES/SKILLS ===============*/
-.services__item {
-  background: linear-gradient(135deg, var(--container-color), rgba(45, 212, 191, 0.05));
-  padding: 2rem;
-  border-radius: 1rem;
-  transition: all 0.3s ease;
-  border: 2px solid rgba(45, 212, 191, 0.1);
-  position: relative;
-  overflow: hidden;
-}
-.services__item::before {
-  content: "✓";
-  position: absolute;
-  top: 10px;
-  right: 15px;
-  font-size: 2rem;
-  color: var(--first-color);
-  opacity: 0;
-  transform: scale(0.5) rotate(-45deg);
-  transition: all 0.3s ease;
-}
-.services__item:hover::before {
-  opacity: 1;
-  transform: scale(1) rotate(0deg);
-}
-.services__item:hover {
-  transform: translateY(-12px);
-  box-shadow: 0 12px 24px rgba(45, 212, 191, 0.2);
-  border-color: var(--first-color);
-  background: linear-gradient(135deg, rgba(45, 212, 191, 0.1), rgba(45, 212, 191, 0.08));
-}
-
-/*=============== TESTIMONIALS ===============*/
-.testimonials__container {
-  overflow-x: auto;
-  white-space: nowrap;
-  scroll-snap-type: x mandatory;
-}
-.testimonials__item {
-  display: inline-block;
-  scroll-snap-align: start;
-  width: 300px;
-  margin-right: 1rem;
-}
-
 /*=============== CONTACT ===============*/
 .contact .container { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; align-items: start; }
 .contact__details { background-color: var(--container-color); padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
@@ -452,42 +407,6 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .skills__tags li:hover { border-color: var(--first-color); background: rgba(45, 212, 191, 0.18); }
 
-/* Specific responsive grid overrides for section components */
-.about__grid,
-.projects__container,
-.jobs .container {
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
-}
-
-/*=============== LOGOS & IMAGES (sjednocené) ===============*/
-.project__logo {
-  max-width: 120px;
-  height: auto;
-  border-radius: 0.75rem;
-  background-color: var(--container-color);
-  padding: 0.5rem;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
-  transition: all 0.3s ease;
-}
-.project__logo:hover {
-  transform: scale(1.12) rotate(-2deg);
-  box-shadow: 0 8px 20px transparent;
-}
-.projects__item img {
-  max-width: 100px;
-  height: auto;
-  margin-bottom: 1rem;
-  border-radius: 0.5rem;
-  background-color: var(--container-color);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.25);
-  transition: all 0.3s ease;
-}
-.projects__item img:hover {
-  transform: scale(1.1) rotate(2deg);
-  box-shadow: 0 8px 16px transparent;
-}
-.projects__item .project__preview { max-width: 200px; padding: 0; border: 1px solid rgba(45, 212, 191, 0.25); }
-.projects__item .project__preview:hover { transform: scale(1.04); }
 
 /*=============== BUTTON PURPLE (sjednocené) ===============*/
 .btn-purple {
@@ -577,33 +496,6 @@ img { display: block; max-width: 100%; height: auto; }
   .section { opacity: 1; }
 }
 
-/*=============== UNIFORM PROJECT MEDIA ===============*/
-.projects__item .project__cover,
-.projects__item .project__media {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  aspect-ratio: 800 / 418;
-  margin: 0 0 1.1rem;
-  border-radius: 0.75rem;
-  border: 1px solid rgba(45, 212, 191, 0.25);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-  transform: none;
-}
-.projects__item .project__cover { object-fit: cover; object-position: top left; padding: 0; background: var(--container-color); }
-.projects__item .project__media {
-  object-fit: contain;
-  padding: 1.75rem;
-  background: radial-gradient(circle at 80% 20%, rgba(45, 212, 191, 0.18), transparent 55%), linear-gradient(160deg, #11132f, #1b1446);
-}
-.projects__item .project__cover:hover,
-.projects__item .project__media:hover { transform: translateY(-2px); box-shadow: 0 10px 22px transparent; }
-
-/* Work logos: same height, natural width */
-.jobs__item .job__logo { width: auto; height: 56px; max-width: 160px; object-fit: contain; padding: 0.5rem 0.75rem; margin-bottom: 1rem; }
-.jobs__item .job__logo:hover { transform: none; }
-
 /*=============== HERO FACTS ===============*/
 .home__facts { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.9rem 0 0.2rem; padding: 0; }
 .home__facts li { padding: 0.3rem 0.8rem; border-radius: 999px; border: 1px solid rgba(45, 212, 191, 0.35); background: rgba(45, 212, 191, 0.08); color: var(--title-color); font-size: var(--small-font-size); }
@@ -687,4 +579,107 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.02em; }
 }
 @media (min-width: 769px) and (max-width: 860px) {
   .nav__logo, .nav__link { font-size: var(--smaller-font-size); }
+}
+
+/*=============== ROZLOŽENÍ SEKCÍ ===============*/
+.section__title { width: min(var(--container-max), 100% - 2 * var(--container-gutter)); margin: 0 auto 2rem; font-size: 1.75rem; text-align: left; color: var(--title-color); }
+.about__intro { width: min(var(--container-max), 100% - 2 * var(--container-gutter)); max-width: none; margin: -1rem auto 2rem; padding: 0; }
+.section__title span { color: inherit; }
+.section { padding-block: 4rem 0; }
+.contact.section { padding-bottom: 4rem; }
+.nav.container { width: min(1280px - 2 * var(--container-gutter), 100% - 2 * var(--container-gutter)); padding-inline: 0; }
+
+/* Úvod */
+.social-icons a, .social-icons a:hover { opacity: 1; transform: none; border-radius: 50%; border: 1px solid rgba(94, 234, 212, 0.35); background: transparent; }
+.social-icons a:hover { background: rgba(94, 234, 212, 0.14); }
+.icon { width: 22px; height: 22px; border-radius: 0; box-shadow: none; }
+
+/* O mně: příběh jako text, přístup jako přehled */
+.about__grid { grid-template-columns: 1fr; gap: 2rem; }
+.about__grid .about__item:first-child, .about__grid .about__item:first-child:hover { background: none; padding: 0; }
+.about__item p:last-child { margin-bottom: 0; }
+.about__item p { max-width: 70ch; }
+#approach ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1.25rem 2rem; }
+#approach li { margin: 0; }
+#approach strong { display: block; color: var(--title-color); }
+
+/* Praxe: jedna karta na řádek, hlavička s logem, čitelné body */
+.jobs .container { grid-template-columns: 1fr; }
+.jobs__item { padding: 1.75rem; border: 1px solid rgba(148, 163, 184, 0.12); }
+.jobs__item > p { margin-bottom: 1rem; max-width: 70ch; }
+.job__head { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.25rem; }
+.job__logo { flex: none; width: 104px; height: 60px; object-fit: contain; padding: 0.6rem; border-radius: 0.6rem; background: #fff; }
+.job__head h3 { font-size: 1.125rem; line-height: 1.35; color: var(--title-color); }
+.job__meta { margin-top: 0.25rem; font-size: var(--small-font-size); color: var(--first-color); }
+.jobs__item ul { list-style: none; display: grid; gap: 0.7rem; }
+.jobs__item li { position: relative; padding-left: 1.25rem; max-width: 72ch; }
+.jobs__item li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 6px; height: 6px; border-radius: 50%; background: var(--first-color); }
+.jobs__item strong { color: var(--title-color); font-weight: 600; }
+
+/* Vzdělání */
+.education__item img { width: 76px; height: 52px; max-height: none; object-fit: contain; padding: 0.4rem; border-radius: 0.6rem; background: #fff; }
+
+/* Dovednosti: řádky místo krabic */
+.skills__grid { grid-template-columns: 1fr; gap: 0; }
+.skills__group { background: none; border: 0; border-top: 1px solid rgba(148, 163, 184, 0.18); border-radius: 0; padding: 1.25rem 0; }
+.skills__group h3 { color: var(--title-color); margin-bottom: 0.75rem; }
+.skills__tags li { font-size: var(--small-font-size); }
+
+/* Projekty */
+.projects__category { margin-bottom: 2.5rem; }
+.projects__category:last-child { margin-bottom: 0; }
+.projects__category h3 { border: 0; padding: 0; color: var(--first-color); margin-bottom: 1.25rem; }
+.projects__container { grid-template-columns: 1fr; }
+.projects__item { display: flex; flex-direction: column; padding: 0; overflow: hidden; border: 1px solid rgba(148, 163, 184, 0.16); border-radius: 1rem; }
+.projects__item::before { display: none; }
+.project__cover { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left; }
+.project__body { flex: 1; display: flex; flex-direction: column; padding: 1.25rem; }
+.projects__item h4 { font-size: 1.0625rem; }
+.project__links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.projects__item .project__links a { margin: 0; padding-block: 0.35rem; }
+
+/* Kontakt: jeden blok */
+.contact .container { grid-template-columns: 1fr; gap: 1.5rem; }
+.contact__details, .contact__actions, .contact__details:hover { background: none; padding: 0; }
+.contact__methods { gap: 0; }
+.contact__method, .contact__method:hover { display: grid; grid-template-columns: 5.5rem 1fr; align-items: center; background: none; border: 0; border-top: 1px solid rgba(148, 163, 184, 0.18); border-radius: 0; padding: 1rem 0; transform: none; }
+.contact__method strong { margin: 0; }
+.contact__link { word-break: normal; overflow-wrap: anywhere; }
+.contact__copy-status { grid-column: 2; min-height: 0; margin: 0; }
+.contact__actions { flex-direction: row; flex-wrap: wrap; }
+.contact__actions .button { flex: 1 1 200px; width: auto; padding: 1rem 1.5rem; border: 1px solid var(--first-color); }
+.contact__actions .button-secondary, .contact__actions .button-secondary:hover { background: transparent; color: var(--first-color); }
+.contact__actions .button-secondary:hover { background: rgba(94, 234, 212, 0.1); }
+
+@media (min-width: 600px) {
+  .projects__container { grid-template-columns: 1fr 1fr; }
+  /* Lichá poslední karta na celou šířku, aby vedle ní nezůstala díra. */
+  .projects__item:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; }
+  .projects__item:last-child:nth-child(odd) .project__cover { width: 50%; }
+  .skills__group { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; }
+  .skills__group h3 { margin: 0.35rem 0 0; }
+}
+@media (max-width: 1199px) {
+  .home { min-height: 0; }
+  .home__grid { padding-block: 4rem; }
+}
+@media (min-width: 769px) and (max-width: 1199px) {
+  .home__title { font-size: 3rem; line-height: 1.05; }
+  .home__facts { justify-content: flex-start; }
+  .home__icons { justify-content: flex-start; }
+}
+@media (max-width: 768px) {
+  .nav__menu { right: 0; }
+  .home__grid { padding-block: 2.5rem 3rem; gap: 1.5rem; }
+  .home__image-wrapper { order: -1; margin: 0; }
+  .home__image { width: 136px; height: 136px; padding: 4px; }
+  .home__title { font-size: 2.5rem; line-height: 1.1; }
+  .home__content { gap: 1.1rem; width: 100%; }
+  .home__icons { margin-top: 0.5rem; }
+ }
+@media (max-width: 480px) {
+  .home__actions { flex-direction: column; width: 100%; gap: 0.75rem; }
+  .home__actions .button, .home__actions .btn-purple { width: 100%; }
+  .jobs__item { padding: 1.25rem; }
+  .job__head { align-items: flex-start; flex-direction: column; gap: 0.9rem; }
 }
