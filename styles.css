@@ -705,3 +705,13 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.02em; }
   .projects__item p { margin-bottom: 0.25rem; }
   .projects__container { gap: 1rem; }
 }
+
+/* Language switch */
+.nav__lang { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; margin-left: 1rem; border: 1px solid rgba(94, 234, 212, 0.35); border-radius: 0.6rem; color: var(--first-color); font-size: var(--small-font-size); font-weight: var(--font-semi-bold); text-decoration: none; }
+.nav__lang:hover { background: rgba(94, 234, 212, 0.1); }
+.nav__lang:focus-visible { outline: 3px solid var(--first-color); outline-offset: 3px; }
+.nav__menu { margin-left: auto; }
+@media (max-width: 768px) {
+  .nav__lang { margin-left: auto; margin-right: 1rem; order: 1; }
+  .nav__toggle { order: 2; }
+}

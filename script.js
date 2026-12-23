@@ -92,20 +92,24 @@ toggleBackToTop();
 const copyEmailButton = document.getElementById('copy-email');
 const copyEmailStatus = document.getElementById('copy-email-status');
 const contactEmail = document.getElementById('contact-email');
+const copyTexts = document.documentElement.lang === 'cs'
+  ? { done: 'Zkopírováno', copied: 'E-mailová adresa je zkopírovaná.', manual: 'Adresa je označená, zkopírujte ji klávesami Ctrl+C.' }
+  : { done: 'Copied', copied: 'Email address copied to clipboard.', manual: 'Press Ctrl+C to copy the selected address.' };
 
 if (copyEmailButton && contactEmail) {
+  const copyLabel = copyEmailButton.textContent;
   copyEmailButton.addEventListener('click', async () => {
     const email = contactEmail.textContent.trim();
     try {
       await navigator.clipboard.writeText(email);
-      copyEmailButton.textContent = 'Copied';
-      if (copyEmailStatus) copyEmailStatus.textContent = 'Email address copied to clipboard.';
+      copyEmailButton.textContent = copyTexts.done;
+      if (copyEmailStatus) copyEmailStatus.textContent = copyTexts.copied;
     } catch {
       window.getSelection().selectAllChildren(contactEmail);
-      if (copyEmailStatus) copyEmailStatus.textContent = 'Press Ctrl+C to copy the selected address.';
+      if (copyEmailStatus) copyEmailStatus.textContent = copyTexts.manual;
     }
     setTimeout(() => {
-      copyEmailButton.textContent = 'Copy';
+      copyEmailButton.textContent = copyLabel;
       if (copyEmailStatus) copyEmailStatus.textContent = '';
     }, 3000);
   });

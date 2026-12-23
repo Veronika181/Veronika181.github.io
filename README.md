@@ -24,6 +24,8 @@ Personal portfolio website showcasing my QA work experience, skills and projects
 
 Open `index.html` in any modern browser – no build step is needed.
 
+The Czech page `cs/index.html` is generated. After a change in `index.html` run `node scripts/build-cs.mjs`.
+
 ## Automated tests
 
 The site is covered by a [Playwright](https://playwright.dev) suite in [`tests/e2e`](tests/e2e), run by GitHub Actions on every push and pull request – on desktop Chrome and an emulated Pixel 7:

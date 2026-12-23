@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 
 const SITE_URL = 'https://veronika181.github.io/';
 
@@ -23,6 +25,23 @@ test.describe('Page basics', () => {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', SITE_URL);
     await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', `${SITE_URL}images/og-image.jpg`);
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /.{50,}/);
+  });
+});
+
+test.describe('Czech version', () => {
+  test('is built from the current English page', () => {
+    const script = fileURLToPath(new URL('../../../scripts/build-cs.mjs', import.meta.url));
+    expect(execFileSync(process.execPath, [script, '--check'], { encoding: 'utf8' })).toContain('up to date');
+  });
+
+  test('language switch leads to Czech and back', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: 'CZ, Czech version' }).click();
+    await expect(page).toHaveURL(/\/cs\/$/);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'cs');
+
+    await page.getByRole('link', { name: 'EN, anglická verze' }).click();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   });
 });
 
