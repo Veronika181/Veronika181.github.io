@@ -674,7 +674,7 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.02em; }
   .home__image-wrapper { order: -1; margin: 0; }
   .home__image { width: 136px; height: 136px; padding: 4px; }
   .home__title { font-size: 2.5rem; line-height: 1.1; }
-  .home__content { gap: 1.1rem; width: 100%; }
+  .home__content { gap: 1.1rem; width: 100%; justify-self: center; }
   .home__icons { margin-top: 0.5rem; }
  }
 @media (max-width: 480px) {
