@@ -35,21 +35,10 @@ home.submitValidityCheck();
 
 assertTrue(
     home.plateInputIsInvalid());`],
-  'selenium-python': ['test_home.py', `def test_buy_button_opens_purchase(home):
-    home.click_buy()
-
-    assert home.heading() == \\
-        "Informace o vozidle"`],
   ai: ['test_llm_evals.py', `def test_judge_rejects_a_weak_suite():
     verdict = judge_coverage(story, weak)
 
     assert verdict.score <= 2`],
-  'playwright-course': ['ClientAppPO.spec.ts', `await loginPage.goTo();
-await dashboardPage
-  .searchProductAddCart(
-    data.productName);
-await dashboardPage
-  .navigateToCart();`],
   payment: ['test_payments_api.py', `("99999.99",  "ACSC", None),
 ("100000.00", "ACSC", None),
 # one cent over is rejected
@@ -69,7 +58,6 @@ empty b, 3, , , 400`],
 const pages = {
   'web-design': 'https://veronika181.github.io/web-design/',
   calorie: 'https://veronika181.github.io/--Calorie-calculator-app--/',
-  weather: 'https://veronikaweatherapp.netlify.app/',
 };
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -96,11 +84,6 @@ await Promise.all([
   ...Object.entries(pages).filter(([n]) => wanted(n)).map(async ([name, url]) => {
     const page = await browser.newPage({ viewport: { width: 1200, height: 675 }, deviceScaleFactor: 2 / 3, reducedMotion: 'reduce' });
     await page.goto(url, { waitUntil: 'networkidle' });
-    if (name === 'weather') {
-      await page.locator('.search input').fill('Praha');
-      await page.keyboard.press('Enter');
-      await page.waitForTimeout(2500);
-    }
     await page.screenshot({ path: path.join(root, `images/cover-${name}.jpg`), type: 'jpeg', quality: 86 });
   }),
 ]);

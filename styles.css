@@ -23,8 +23,8 @@
   --h2-font-size: 1.25rem;
   --h3-font-size: 1rem;
   --normal-font-size: .938rem;
-  --small-font-size: .813rem;
-  --smaller-font-size: .75rem;
+  --small-font-size: .875rem;
+  --smaller-font-size: .813rem;
 
   /*========== Font weight ==========*/
   --font-regular: 400;
@@ -682,4 +682,26 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.02em; }
   .home__actions .button, .home__actions .btn-purple { width: 100%; }
   .jobs__item { padding: 1.25rem; }
   .job__head { align-items: flex-start; flex-direction: column; gap: 0.9rem; }
+}
+
+/* More projects: short list without covers */
+.projects__more { display: grid; }
+.projects__more li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1.5rem; padding-block: 1rem; border-top: 1px solid rgba(148, 163, 184, 0.16); }
+.projects__more li > div:first-child { flex: 1 1 18rem; }
+.projects__more h4 { font-size: 1.0625rem; color: var(--title-color); }
+.projects__more p { color: var(--text-color); }
+.projects__more .project__links { margin-top: 0; }
+.projects__more a { color: var(--first-color); font-weight: var(--font-medium); }
+.projects__more a:hover { color: var(--first-color-alt); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Comfortable touch targets */
+.project__links a, .projects__item .project__links a { display: inline-flex; align-items: center; min-height: 2.75rem; padding-block: 0; }
+.nav__logo { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+/* Phones: lower covers and tighter cards keep the page short */
+@media (max-width: 599px) {
+  .project__cover { aspect-ratio: 5 / 2; }
+  .project__body { padding: 1rem 1rem 0.5rem; }
+  .projects__item p { margin-bottom: 0.25rem; }
+  .projects__container { gap: 1rem; }
 }
