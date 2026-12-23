@@ -87,12 +87,11 @@
         <h3>QA Engineer | projekt pro Ministerstvo zemědělství ČR</h3>
         <p class="org">O2 IT Services s.r.o. · <a href="https://www.o2its.cz/">o2its.cz</a></p>
         <ul>
-          <li><b>Komplexní testování LPIS:</b> mapové vrstvy, geometrie parcel, BPEJ, eroze, logika GIS.</li>
-          <li><b>End-to-end validace UI/API/DB:</b> kontrola konzistence dat, analýza odpovědí API, prošetřování logů.</li>
-          <li><b>Ověřování dat v SQL:</b> SELECT, WHERE, JOIN, validace složitých datových struktur.</li>
-          <li><b>Automatizace v Playwrightu a Seleniu:</b> stabilní selektory, optimalizace testů, spouštění v CI/CD (Jenkins).</li>
-          <li><b>Kritické scénáře a hraniční případy:</b> ladění problémů v API a datech, podpora týmu při analýze a návrhu testů.</li>
-          <li><b>Automatizace testů s pomocí AI:</b> psaní nových automatizovaných testů s Claudem a jeho využití k analýze a opravě padajících testů; Copilot a Claude pro návrh testů, generování kroků a rychlou analýzu chyb.</li>
+          <li><b>Testování systému LPIS:</b> mapové vrstvy, hranice parcel a pravidla pro zemědělské dotace.</li>
+          <li><b>Kontrola UI, API a databáze:</b> ověřuji, že data všude souhlasí, pomocí SQL a logů.</li>
+          <li><b>Automatizované testy:</b> Java a Selenium, Playwright, spouštění v Jenkinsu.</li>
+          <li><b>Návrh testů:</b> hlavní scénáře i hraniční případy, spolupráce s vývojáři a analytiky.</li>
+          <li><b>AI v testování:</b> s Claudem a Copilotem navrhuji testy, píšu nové a opravuji padající.</li>
         </ul>
       </div>
     </div>
@@ -104,11 +103,12 @@
         <p class="org">Creditas Digital Factory s.r.o. · <a href="https://www.creditas.cz/">creditas.cz</a></p>
         <p class="meta">Olomouc</p>
         <ul>
-          <li><b>Testování mobilního a webového bankovnictví:</b> iOS, Android a web; tuzemské, SEPA a SWIFT platby, validace IBAN a BIC, QR platby, notifikace.</li>
-          <li><b>Onboarding klienta a přihlášení:</b> ověření identity, zadávání údajů, schvalovací kroky, bezpečnostní prvky, zpracování chyb.</li>
-          <li><b>Validace formulářů a platební logiky:</b> chybové hlášky, validace polí, obchodní pravidla, chování v hraničních případech.</li>
-          <li><b>Konzistence UI/API/DB a logy v Kibaně:</b> ověřování dat napříč vrstvami, dohledávání neúspěšných plateb v logách.</li>
-          <li><b>Práce v Azure DevOps:</b> testovací případy, Boards, spolupráce v Kanbanu.</li>
+          <li><b>Mobilní a webové bankovnictví:</b> iOS, Android a web.</li>
+          <li><b>Platby:</b> tuzemské, SEPA a SWIFT, QR platby, kontrola IBAN a BIC, notifikace.</li>
+          <li><b>Založení klienta a přihlášení:</b> ověření identity, zadávání údajů, bezpečnostní prvky.</li>
+          <li><b>Formuláře a pravidla:</b> chybové hlášky, kontrola polí, hraniční případy.</li>
+          <li><b>Logy v Kibaně:</b> dohledání, kde platba selhala.</li>
+          <li><b>Azure DevOps:</b> testovací případy, hlášení a přetestování chyb, Kanban.</li>
         </ul>
       </div>
     </div>
@@ -120,11 +120,10 @@
         <p class="org">Státní pozemkový úřad · <a href="https://www.spucr.cz/">spucr.cz</a></p>
         <p class="meta">Opava · zemědělství, lesnictví a rybářství</p>
         <ul>
-          <li><b>Práce s daty GIS:</b> geometrie parcel, pozemkové úpravy, mapové vrstvy, přesnost prostorových dat.</li>
-          <li><b>Půdní a environmentální analýzy:</b> BPEJ, eroze, ukazatele sucha, klasifikace půd.</li>
-          <li><b>Kontrola a validace dat:</b> porovnávání mapových vrstev, geometrických dat a záznamů v registrech.</li>
-          <li><b>Komunikace s vlastníky pozemků:</b> administrativní podpora, dokumentace, koordinace pozemkových úprav.</li>
-          <li><b>Technická práce s geoprostorovými daty:</b> kontrola, interpretace a ověřování vstupů GIS pro úřední řízení.</li>
+          <li><b>Data GIS:</b> hranice parcel, mapové vrstvy a pozemkové úpravy.</li>
+          <li><b>Půda a krajina:</b> BPEJ, eroze, sucho a klasifikace půd.</li>
+          <li><b>Kontrola dat:</b> porovnání map, geometrie a záznamů v registrech.</li>
+          <li><b>Komunikace s vlastníky:</b> dokumentace a koordinace pozemkových úprav.</li>
         </ul>
       </div>
     </div>
@@ -137,22 +136,22 @@
   <div class="body">
     <div class="project">
       <h3>Testy platebního API (SEPA, ISO 20022, SOAP)</h3>
-      <p>Testy simulované platební služby v pytestu: SEPA a okamžité platby přes REST, ISO 20022 pain.001/pacs.002 (XSD, XPath), SOAP podle WSDL, události v Kafce a zůstatky v SQL. Test strategie podle rizik; běží v GitHub Actions i GitLab CI. Test na XXE odhalil chybu (HTTP 500 místo odmítnutí FF01).</p>
+      <p>Testy simulované bankovní služby v pytestu: SEPA a okamžité platby, limity, duplicity a blokované účty. REST, ISO 20022 XML, SOAP, Kafka a SQL. Testy našly skutečnou chybu ve zpracování XML.</p>
       <p class="link"><a href="https://github.com/Veronika181/payment-api-tests">github.com/Veronika181/payment-api-tests</a></p>
     </div>
     <div class="project">
       <h3>Testovací framework Selenium + Java</h3>
-      <p>Vlastní framework pro edalnice.gov.cz: Page Object Model, paralelní běh, data providery, Selenium Grid v Dockeru (Chrome, Edge), Allure reporty se screenshoty, CI v GitHub Actions.</p>
+      <p>Automatizované testy webu edalnice.gov.cz v Javě: Page Object Model, paralelní běh a report z testů online.</p>
       <p class="link"><a href="https://github.com/Veronika181/selenium-java-edalnice">github.com/Veronika181/selenium-java-edalnice</a></p>
     </div>
     <div class="project">
       <h3>Automatizace testů API (REST Assured, Postman + Newman)</h3>
-      <p>Testy REST API v Javě s REST Assured a kolekce Postmanu spouštěné Newmanem, automaticky v CI s HTML reporty.</p>
+      <p>Testy REST API v Javě a v Postmanu. Spouštějí se automaticky a mají online report.</p>
       <p class="link"><a href="https://github.com/Veronika181/rest-assured-api-tests">github.com/Veronika181/rest-assured-api-tests</a> · <a href="https://github.com/Veronika181/postman-api-tests">github.com/Veronika181/postman-api-tests</a></p>
     </div>
     <div class="project">
       <h3>AI Test Assistant (Claude API)</h3>
-      <p>Nástroj, který pomocí Claude API navrhuje testovací případy (pozitivní, negativní, hraniční) z uživatelských příběhů. Výstup AI automaticky kontrolují pravidla kvality a druhý model v roli hodnotitele (LLM-as-judge), evaly běží v CI.</p>
+      <p>Claude navrhuje testovací případy z uživatelských příběhů. Automatické testy a druhý model kontrolují kvalitu jeho odpovědí.</p>
       <p class="link"><a href="https://github.com/Veronika181/claude-test-assistant">github.com/Veronika181/claude-test-assistant</a></p>
     </div>
   </div>
@@ -162,24 +161,27 @@
   <h2>Dovednosti</h2>
   <div class="body">
     <div class="skills">
-      <span>Automatizace testů (Playwright, Selenium)</span>
-      <span>Automatizace testů API (REST Assured, Postman)</span>
-      <span>Testování API v Postmanu</span>
-      <span>SoapUI</span>
-      <span>Bankovnictví a platby: SEPA (i okamžité), SWIFT</span>
-      <span>SOAP/WSDL</span>
-      <span>Analýza logů (Kibana)</span>
+      <span>Java</span>
+      <span>Selenium WebDriver</span>
+      <span>Playwright</span>
+      <span>TestNG / JUnit</span>
+      <span>Page Object Model</span>
       <span>Základy Pythonu (pytest)</span>
+      <span>SQL (Oracle SQL Developer)</span>
+      <span>REST Assured</span>
+      <span>Postman</span>
+      <span>SoapUI, SOAP/WSDL</span>
+      <span>Platby: SEPA (i okamžité), SWIFT</span>
+      <span>Návrh testů, průzkumné testování</span>
+      <span>Analýza logů (Kibana)</span>
       <span>CI/CD (Jenkins)</span>
-      <span>Automatizace testů s pomocí AI (Claude, Copilot)</span>
+      <span>AI v testování (Claude, Copilot)</span>
       <span>Testování výstupů LLM</span>
-      <span>Oracle SQL Developer</span>
-      <span>Microsoft Access</span>
-      <span>Git, GitHub, Sourcetree</span>
-      <span>Atlassian (Jira, Confluence, Bitbucket)</span>
+      <span>Jira, Confluence, Bitbucket</span>
       <span>Azure DevOps</span>
-      <span>Visual Studio, VS Code</span>
-      <span>IntelliJ IDEA</span>
+      <span>Git, GitHub, Sourcetree</span>
+      <span>IntelliJ IDEA, VS Code, Visual Studio</span>
+      <span>Microsoft Access</span>
     </div>
   </div>
 </section>
@@ -194,11 +196,8 @@
         <p class="org"><a href="https://www.czechitas.cz/kurzy/digitalni-akademie-testovani">czechitas.cz</a></p>
         <ul>
           <li>Principy testování a agilní metodiky</li>
-          <li>Manuální i automatizované testování</li>
-          <li>Tvorba a dokumentace testovacích případů</li>
-          <li>Práce s JIRA a Zephyr</li>
-          <li>Základy SQL a HTML/CSS pro testování webu</li>
-          <li>Týmová komunikace a spolupráce, analytické myšlení, řešení problémů, organizace času</li>
+          <li>Manuální a automatizované testování, testovací případy</li>
+          <li>JIRA, Zephyr, základy SQL a HTML/CSS</li>
         </ul>
       </div>
     </div>
@@ -207,7 +206,7 @@
       <div>
         <h3>PyLadies | Začátečnický kurz programování v Pythonu</h3>
         <p class="org"><a href="https://pyladies.cz/">pyladies.cz</a></p>
-        <p>Základy programování v Pythonu: proměnné, podmínky, cykly, funkce, práce se soubory, moduly a knihovny, základy testování a tvorba jednoduchých aplikací.</p>
+        <p>Základy Pythonu: podmínky, cykly, funkce, práce se soubory a jednoduché aplikace.</p>
       </div>
     </div>
     <div class="item">
@@ -215,7 +214,7 @@
       <div>
         <h3>Diplomovaná specialistka (DiS.) – Regionální politika v zemědělství</h3>
         <p class="org">Masarykova střední škola zemědělská a Vyšší odborná škola, Opava · <a href="https://www.zemedelka-opava.cz/">zemedelka-opava.cz</a></p>
-        <p>Vyšší odborné studium zaměřené na ekonomiku, legislativu, dotační politiku, veřejnou správu a rozvoj venkova.</p>
+        <p>Ekonomika, legislativa, dotace, veřejná správa a rozvoj venkova.</p>
       </div>
     </div>
   </div>

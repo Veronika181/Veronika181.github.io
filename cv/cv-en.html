@@ -87,12 +87,11 @@
         <h3>QA Engineer | project for the Ministry of Agriculture of the Czech Republic</h3>
         <p class="org">O2 IT Services s.r.o. · <a href="https://www.o2its.cz/">o2its.cz</a></p>
         <ul>
-          <li><b>Comprehensive LPIS testing:</b> map layers, parcel geometry, BPEJ, erosion, GIS logic.</li>
-          <li><b>End-to-end UI/API/DB validation:</b> data consistency checks, API response analysis, log investigation.</li>
-          <li><b>SQL data verification:</b> SELECT, WHERE, JOIN, validation of complex data structures.</li>
-          <li><b>Playwright/Selenium automation:</b> stable selectors, test optimization, CI/CD execution in Jenkins.</li>
-          <li><b>Critical scenario and edge-case coverage:</b> debugging API/data issues, supporting the team with analysis and test design.</li>
-          <li><b>AI-assisted test automation:</b> writing new automated tests with Claude and using it to analyse and fix failing tests; Copilot and Claude for test design, step generation and fast error analysis.</li>
+          <li><b>LPIS testing:</b> map layers, land parcels and rules for farming subsidies.</li>
+          <li><b>UI, API and database checks:</b> I use SQL and logs to check that the data matches everywhere.</li>
+          <li><b>Automated tests:</b> Java and Selenium, Playwright, runs in Jenkins.</li>
+          <li><b>Test design:</b> main scenarios and edge cases, work with developers and analysts.</li>
+          <li><b>AI in testing:</b> I use Claude and Copilot to design tests, write new ones and fix failing ones.</li>
         </ul>
       </div>
     </div>
@@ -104,11 +103,12 @@
         <p class="org">Creditas Digital Factory s.r.o. · <a href="https://www.creditas.cz/">creditas.cz</a></p>
         <p class="meta">Olomouc</p>
         <ul>
-          <li><b>Mobile and web banking testing:</b> iOS, Android and web; domestic, SEPA and SWIFT payments, IBAN and BIC validation, QR payments, notifications.</li>
-          <li><b>Client onboarding and login flow:</b> identity verification, data entry, approval steps, security features, error handling.</li>
-          <li><b>Form and payment logic validation:</b> error messages, field validation, business rules, edge-case behaviour.</li>
-          <li><b>UI/API/DB consistency and Kibana logs:</b> cross-layer data verification, tracing failed payments in backend logs.</li>
-          <li><b>Azure DevOps workflow:</b> test cases, Boards, Kanban collaboration.</li>
+          <li><b>Mobile and web banking:</b> iOS, Android and web.</li>
+          <li><b>Payments:</b> domestic, SEPA and SWIFT, QR payments, IBAN and BIC checks, notifications.</li>
+          <li><b>Client onboarding and login:</b> identity checks, data entry, security features.</li>
+          <li><b>Forms and rules:</b> error messages, field checks, edge cases.</li>
+          <li><b>Logs in Kibana:</b> finding where a payment failed.</li>
+          <li><b>Azure DevOps:</b> test cases, bug reports and retests, Kanban.</li>
         </ul>
       </div>
     </div>
@@ -120,11 +120,10 @@
         <p class="org">State Land Office (Státní pozemkový úřad) · <a href="https://www.spucr.cz/">spucr.cz</a></p>
         <p class="meta">Opava · agriculture, forestry and fishing</p>
         <ul>
-          <li><b>GIS data work:</b> parcel geometry, land consolidation, map layers, spatial data accuracy.</li>
-          <li><b>Soil and environmental analysis:</b> BPEJ, erosion, drought indicators, soil classification.</li>
-          <li><b>Data consistency and validation:</b> cross-checking map layers, geometric data and registry records.</li>
-          <li><b>Landowner communication:</b> administrative support, documentation, coordination of land adjustments.</li>
-          <li><b>Technical work with geospatial datasets:</b> reviewing, interpreting and verifying GIS inputs for official land processes.</li>
+          <li><b>GIS data:</b> land parcels, map layers and land consolidation.</li>
+          <li><b>Soil and landscape:</b> soil quality codes (BPEJ), erosion, drought and soil types.</li>
+          <li><b>Data checks:</b> comparing maps, geometry and registry records.</li>
+          <li><b>Landowners:</b> documents and coordination of land changes.</li>
         </ul>
       </div>
     </div>
@@ -137,22 +136,22 @@
   <div class="body">
     <div class="project">
       <h3>Payment API tests (SEPA, ISO 20022, SOAP)</h3>
-      <p>pytest suite for a simulated payment service: SEPA and instant payments over REST, ISO 20022 pain.001/pacs.002 with XSD validation and XPath checks, a SOAP service from its WSDL, Kafka events (real broker in CI) and balances verified with SQL. Risk-based test strategy; runs in GitHub Actions and GitLab CI. An XXE test found a defect (HTTP 500 instead of an FF01 rejection).</p>
+      <p>Tests of a simulated bank service in pytest: SEPA and instant payments, limits, duplicates and blocked accounts. REST, ISO 20022 XML, SOAP, Kafka and SQL. The tests found a real bug in XML processing.</p>
       <p class="link"><a href="https://github.com/Veronika181/payment-api-tests">github.com/Veronika181/payment-api-tests</a></p>
     </div>
     <div class="project">
       <h3>Selenium + Java test automation framework</h3>
-      <p>Own framework for edalnice.gov.cz: Page Object Model, parallel runs, data providers, Selenium Grid in Docker (Chrome, Edge), Allure reports with screenshots, CI in GitHub Actions.</p>
+      <p>Automated tests of the edalnice.gov.cz website in Java: Page Object Model, parallel runs and a test report online.</p>
       <p class="link"><a href="https://github.com/Veronika181/selenium-java-edalnice">github.com/Veronika181/selenium-java-edalnice</a></p>
     </div>
     <div class="project">
       <h3>API test automation (REST Assured, Postman + Newman)</h3>
-      <p>REST API tests in Java with REST Assured and Postman collections run by Newman, executed automatically in CI with HTML reports.</p>
+      <p>REST API tests in Java and in Postman. They run automatically and have an online report.</p>
       <p class="link"><a href="https://github.com/Veronika181/rest-assured-api-tests">github.com/Veronika181/rest-assured-api-tests</a> · <a href="https://github.com/Veronika181/postman-api-tests">github.com/Veronika181/postman-api-tests</a></p>
     </div>
     <div class="project">
       <h3>AI Test Assistant (Claude API)</h3>
-      <p>Tool that designs test cases (positive, negative, boundary) from user stories with the Claude API. The AI output is checked automatically by quality rules and by a second model as a judge (LLM-as-judge), with evals in CI.</p>
+      <p>Claude designs test cases from user stories. Automated tests and a second model check the quality of its answers.</p>
       <p class="link"><a href="https://github.com/Veronika181/claude-test-assistant">github.com/Veronika181/claude-test-assistant</a></p>
     </div>
   </div>
@@ -162,24 +161,27 @@
   <h2>Skills</h2>
   <div class="body">
     <div class="skills">
-      <span>Test automation (Playwright, Selenium)</span>
-      <span>API test automation (REST Assured, Postman)</span>
-      <span>API testing in Postman</span>
-      <span>SoapUI</span>
-      <span>Banking &amp; payments: SEPA (incl. instant), SWIFT</span>
-      <span>SOAP/WSDL</span>
-      <span>Log analysis (Kibana)</span>
+      <span>Java</span>
+      <span>Selenium WebDriver</span>
+      <span>Playwright</span>
+      <span>TestNG / JUnit</span>
+      <span>Page Object Model</span>
       <span>Python basics (pytest)</span>
+      <span>SQL (Oracle SQL Developer)</span>
+      <span>REST Assured</span>
+      <span>Postman</span>
+      <span>SoapUI, SOAP/WSDL</span>
+      <span>Payments: SEPA (incl. instant), SWIFT</span>
+      <span>Test design, exploratory testing</span>
+      <span>Log analysis (Kibana)</span>
       <span>CI/CD (Jenkins)</span>
-      <span>AI-assisted test automation (Claude, Copilot)</span>
+      <span>AI in testing (Claude, Copilot)</span>
       <span>Testing LLM output</span>
-      <span>Oracle SQL Developer</span>
-      <span>Microsoft Access</span>
-      <span>Git, GitHub, Sourcetree</span>
-      <span>Atlassian (Jira, Confluence, Bitbucket)</span>
+      <span>Jira, Confluence, Bitbucket</span>
       <span>Azure DevOps</span>
-      <span>Visual Studio, VS Code</span>
-      <span>IntelliJ IDEA</span>
+      <span>Git, GitHub, Sourcetree</span>
+      <span>IntelliJ IDEA, VS Code, Visual Studio</span>
+      <span>Microsoft Access</span>
     </div>
   </div>
 </section>
@@ -193,12 +195,9 @@
         <h3>Czechitas | Digital Academy: Software Testing</h3>
         <p class="org"><a href="https://www.czechitas.cz/kurzy/digitalni-akademie-testovani">czechitas.cz</a></p>
         <ul>
-          <li>Testing principles and agile methodologies</li>
-          <li>Manual and automated testing</li>
-          <li>Test case creation and documentation</li>
-          <li>JIRA and Zephyr</li>
-          <li>Basic SQL and HTML/CSS for web testing</li>
-          <li>Team communication and collaboration, analytical thinking, problem-solving, time management</li>
+          <li>Testing principles and agile methods</li>
+          <li>Manual and automated testing, test cases</li>
+          <li>JIRA, Zephyr, basics of SQL and HTML/CSS</li>
         </ul>
       </div>
     </div>
@@ -207,7 +206,7 @@
       <div>
         <h3>PyLadies | Beginner's Python Programming Course</h3>
         <p class="org"><a href="https://pyladies.cz/">pyladies.cz</a></p>
-        <p>Basics of programming in Python: variables, conditions, loops, functions, working with files, modules and libraries, basics of testing and creating simple applications.</p>
+        <p>Python basics: conditions, loops, functions, files and simple applications.</p>
       </div>
     </div>
     <div class="item">
@@ -215,7 +214,7 @@
       <div>
         <h3>Certified specialist (DiS.) – Regional policy in agriculture</h3>
         <p class="org">Masarykova střední škola zemědělská a Vyšší odborná škola, Opava · <a href="https://www.zemedelka-opava.cz/">zemedelka-opava.cz</a></p>
-        <p>Higher professional studies focused on economics, legislation, subsidy policy, public administration and rural development.</p>
+        <p>Economics, law, subsidies, public administration and rural development.</p>
       </div>
     </div>
   </div>
